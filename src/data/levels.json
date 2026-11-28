@@ -1,0 +1,9759 @@
+{
+ "levels": [
+  {
+   "level": {
+    "name": "Level001",
+    "levelId": "c0001",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       6,
+       6
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6
+      ],
+      "hidden": [
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Easy",
+    "challenge": "Tutorial 1 (FTUE): chạm container 3 Purple rồi chạm container còn 1 Purple để gom squad đầu tiên.",
+    "report": {
+     "w": {
+      "newbie": 1,
+      "casual": 1,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 0,
+     "solution": 1,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level002",
+    "levelId": "c0002",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       1,
+       2,
+       2
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       2
+      ],
+      "hidden": [
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       1
+      ],
+      "hidden": [
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Easy",
+    "challenge": "Tutorial 2 (FTUE): đưa 2 Green ra sàn, chọn lại từ sàn để gom; sau đó gom 2 cặp Blue.",
+    "report": {
+     "w": {
+      "newbie": 1,
+      "casual": 1,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 0,
+     "solution": 2,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level003",
+    "levelId": "c0003",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       0,
+       0,
+       5
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       6,
+       0
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       6,
+       5,
+       5
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 0,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6
+      ],
+      "hidden": [
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Easy",
+    "challenge": "3 màu xen kẽ, có 1 chỗ trống trong container và sàn rộng: tự làm lần đầu không có hướng dẫn.",
+    "report": {
+     "w": {
+      "newbie": 1,
+      "casual": 1,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 0,
+     "solution": 7,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level004",
+    "levelId": "c0004",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       5,
+       6,
+       5
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       3,
+       5
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       0,
+       3
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       6,
+       6
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       0,
+       6
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Easy",
+    "challenge": "Lần đầu có container ở dưới sàn (mở lên trên): đi qua lại 2 phía.",
+    "report": {
+     "w": {
+      "newbie": 0.97,
+      "casual": 1,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 0,
+     "solution": 12,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level005",
+    "levelId": "c0005",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       6,
+       3,
+       4
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       3,
+       4,
+       6
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       6,
+       4,
+       5
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       4,
+       5,
+       5
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "Container đầy, không có chỗ trống: sàn 5 ô là chỗ đệm duy nhất. (Mở Undo.)",
+    "report": {
+     "w": {
+      "newbie": 0.67,
+      "casual": 0.78,
+      "skilled": 0.9833333333333333,
+      "expert": 1
+     },
+     "D": 8,
+     "solution": 12,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level006",
+    "levelId": "c0006",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       1,
+       1,
+       5
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       6,
+       0,
+       6
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       3,
+       3,
+       5
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       0,
+       1,
+       6
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       5,
+       1,
+       6
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "Sàn chữ U 7 ô, 5 container đầy (không chỗ trống): phải chọn thứ tự đưa ra sàn.",
+    "report": {
+     "w": {
+      "newbie": 0.61,
+      "casual": 0.89,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 6,
+     "solution": 17,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level007",
+    "levelId": "c0007",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       2,
+       5,
+       5
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       0,
+       4,
+       4
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       3,
+       2,
+       3
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       3,
+       4,
+       2
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       0
+      ],
+      "hidden": [
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       0
+      ],
+      "hidden": [
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Easy",
+    "challenge": "Level nghỉ: sàn rộng 8 ô, 2 container ngắn tạo chỗ trống.",
+    "report": {
+     "w": {
+      "newbie": 1,
+      "casual": 1,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 0,
+     "solution": 14,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level008",
+    "levelId": "c0008",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       1,
+       5,
+       6
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       5,
+       6
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       4,
+       1,
+       5
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       0,
+       6
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       1,
+       4,
+       6
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       2,
+       5
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       0,
+       4
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "6 màu, sàn 6 ô, 4 chỗ trống rải ở 3 container ngắn: tận dụng chỗ trống thay vì đổ ra sàn.",
+    "report": {
+     "w": {
+      "newbie": 0.62,
+      "casual": 0.91,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 6,
+     "solution": 21,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 3
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level009",
+    "levelId": "c0009",
+    "difficulty": 1,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       5,
+       2,
+       2
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       0,
+       2,
+       1
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       5,
+       1,
+       1
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       6,
+       0,
+       5
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       3,
+       6,
+       3
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       6,
+       6,
+       3
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Hard",
+    "challenge": "Level khó đầu tiên: 6 container đầy, sàn chỉ 5 ô. Đổ sai màu ra sàn là kẹt.",
+    "report": {
+     "w": {
+      "newbie": 0.1,
+      "casual": 0.24,
+      "skilled": 0.6833333333333333,
+      "expert": 1
+     },
+     "D": 34,
+     "solution": 21,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 2
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level010",
+    "levelId": "c0010",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       5,
+       2,
+       0
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       0,
+       5,
+       6
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       5,
+       2,
+       0
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       3,
+       6,
+       2
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 0,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       0
+      ],
+      "hidden": [
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       3
+      ],
+      "hidden": [
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Easy",
+    "challenge": "Giới thiệu Hidden buddy \"?\": 2 container có buddy ẩn phía sau, sàn rộng để thử.",
+    "report": {
+     "w": {
+      "newbie": 1,
+      "casual": 1,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 0,
+     "solution": 14,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level011",
+    "levelId": "c0011",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       4,
+       0,
+       4
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       5,
+       5,
+       3
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       4,
+       2,
+       3
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       2,
+       6
+      ],
+      "hidden": [
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       0,
+       6
+      ],
+      "hidden": [
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       0,
+       2
+      ],
+      "hidden": [
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       3,
+       6
+      ],
+      "hidden": [
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Easy",
+    "challenge": "Hidden buddy ở một nửa số container, sàn 8 ô. (Mở Shuffle.)",
+    "report": {
+     "w": {
+      "newbie": 0.99,
+      "casual": 1,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 0,
+     "solution": 16,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level012",
+    "levelId": "c0012",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       6,
+       0,
+       5
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       4,
+       3,
+       4
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       3,
+       0,
+       6
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       1,
+       1,
+       5
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       5,
+       5,
+       0
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 0,
+      "y": 3,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       6,
+       4,
+       4
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "Gần như mọi container đều có buddy ẩn: phải mở dần để biết màu, sàn 7 ô.",
+    "report": {
+     "w": {
+      "newbie": 0.58,
+      "casual": 0.84,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 7,
+     "solution": 25,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level013",
+    "levelId": "c0013",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       3,
+       1,
+       6
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       0,
+       1,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       2,
+       1,
+       6
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       0,
+       3,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       0,
+       0,
+       6
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       5,
+       1,
+       3
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       2,
+       4,
+       3
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "Cyan xuất hiện; Hidden buddy nằm giữa stack (GDD: từ level 13). 7 container đầy, sàn 9 ô.",
+    "report": {
+     "w": {
+      "newbie": 0.61,
+      "casual": 0.89,
+      "skilled": 0.9833333333333333,
+      "expert": 1
+     },
+     "D": 7,
+     "solution": 30,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 6
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level014",
+    "levelId": "c0014",
+    "difficulty": 1,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       7,
+       7,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       7,
+       5,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       6,
+       7,
+       3
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       0,
+       1,
+       3
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       2,
+       1,
+       6
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       0,
+       0,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 0,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       2,
+       3,
+       5
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Hard",
+    "challenge": "7 container đầy, sàn 6 ô, buddy ẩn giữa stack: phải giữ sàn trống để kịp phản ứng khi lộ màu.",
+    "report": {
+     "w": {
+      "newbie": 0.12,
+      "casual": 0.28,
+      "skilled": 0.55,
+      "expert": 1
+     },
+     "D": 37,
+     "solution": 28,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 2
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level015",
+    "levelId": "c0015",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       5,
+       3,
+       6
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       6,
+       4,
+       6
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       4,
+       2,
+       5
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       3,
+       1,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       2,
+       5,
+       2
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       1,
+       5
+      ],
+      "hidden": [
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       3,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 0,
+      "y": 3,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       4
+      ],
+      "hidden": [
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "Sàn chữ T hẹp ở giữa, 8 container (4 chỗ trống) chia 2 phía.",
+    "report": {
+     "w": {
+      "newbie": 0.7,
+      "casual": 0.95,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 4,
+     "solution": 24,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 6
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level016",
+    "levelId": "c0016",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      -1,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       6,
+       0,
+       0
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       7,
+       5,
+       6
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       3,
+       4,
+       3
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       5,
+       4,
+       7
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 0,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       7,
+       4,
+       3,
+       7
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       0,
+       6,
+       5
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Easy",
+    "challenge": "Level nghỉ: sàn 10 ô, buddy ẩn ít.",
+    "report": {
+     "w": {
+      "newbie": 0.98,
+      "casual": 1,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 0,
+     "solution": 22,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level017",
+    "levelId": "c0017",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       1,
+       1,
+       6
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       1,
+       5,
+       4
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       4,
+       7,
+       3
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       0,
+       2,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       3,
+       3,
+       0
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       4,
+       6,
+       7
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       6,
+       0,
+       5
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       7,
+       7,
+       6
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "8 container đầy, buddy ẩn xen kẽ (1 ẩn 1 hiện), 1 container thụt xuống giữa sàn 8 ô.",
+    "report": {
+     "w": {
+      "newbie": 0.4,
+      "casual": 0.89,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 8,
+     "solution": 28,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level018",
+    "levelId": "c0018",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       3,
+       5,
+       3
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       6,
+       1,
+       3
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       1,
+       2,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       2,
+       5,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       7,
+       0,
+       6
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       6,
+       7,
+       7
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 0,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       5,
+       3,
+       5
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       7,
+       4,
+       4
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "8 container đầy, sàn 7 ô: không có chỗ trống, mỗi lần đổ ra sàn phải có kế hoạch gom lại.",
+    "report": {
+     "w": {
+      "newbie": 0.21,
+      "casual": 0.61,
+      "skilled": 0.9666666666666667,
+      "expert": 1
+     },
+     "D": 17,
+     "solution": 30,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 2
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level019",
+    "levelId": "c0019",
+    "difficulty": 2,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       2,
+       3,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       5,
+       7,
+       5
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       3,
+       4,
+       0
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       7,
+       5,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       7,
+       5,
+       4
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       6,
+       3,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 0,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       0,
+       1,
+       2
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       7,
+       6,
+       2,
+       6
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Super Hard",
+    "challenge": "Rất khó: 8 container đầy, sàn 5 ô, phần lớn buddy ẩn. Sai 1-2 bước là kẹt sàn.",
+    "report": {
+     "w": {
+      "newbie": 0,
+      "casual": 0.02,
+      "skilled": 0.016666666666666666,
+      "expert": 0.3
+     },
+     "D": 87,
+     "solution": 33,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level020",
+    "levelId": "c0020",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       6,
+       0,
+       2
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       6,
+       6,
+       4
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       1,
+       0,
+       1
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 6
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       3,
+       3,
+       0
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       6
+      ],
+      "hidden": [
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 0,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       2,
+       4
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       0,
+       2
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Easy",
+    "challenge": "Giới thiệu House: 1 House, gom đúng màu để mở. Sàn 8 ô, có chỗ trống.",
+    "report": {
+     "w": {
+      "newbie": 0.98,
+      "casual": 0.99,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 0,
+     "solution": 19,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level021",
+    "levelId": "c0021",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       2,
+       3,
+       5
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       2,
+       8,
+       7
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 0
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       8,
+       3,
+       0
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       7,
+       8,
+       3
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       0,
+       1,
+       7
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 5
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       5,
+       1,
+       8
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       5,
+       7,
+       1
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "2 House + màu mới (8). Ưu tiên gom màu mở House để có thêm chỗ.",
+    "report": {
+     "w": {
+      "newbie": 0.52,
+      "casual": 0.55,
+      "skilled": 0.95,
+      "expert": 1
+     },
+     "D": 15,
+     "solution": 28,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level022",
+    "levelId": "c0022",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       6,
+       7,
+       7
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       5,
+       3,
+       7
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 6
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       4,
+       3,
+       0
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       7,
+       5,
+       0
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       4,
+       4,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 5
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 3,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       0,
+       2,
+       4
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       3,
+       0,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       1,
+       2,
+       5
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "8 container đầy, 2 House, sàn 8 ô; buddy ẩn giữa stack.",
+    "report": {
+     "w": {
+      "newbie": 0.28,
+      "casual": 0.42,
+      "skilled": 0.95,
+      "expert": 1
+     },
+     "D": 20,
+     "solution": 30,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 4
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level023",
+    "levelId": "c0023",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       7,
+       1,
+       6,
+       4
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       0,
+       4,
+       2
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       8,
+       1,
+       2,
+       7
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       1,
+       7,
+       0
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       8,
+       8
+      ],
+      "hidden": [
+       0,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 0,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       0,
+       6
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 7
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       8,
+       7
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       1,
+       4
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Easy",
+    "challenge": "Level nghỉ: 1 House, 4 chỗ trống, sàn 8 ô.",
+    "report": {
+     "w": {
+      "newbie": 0.89,
+      "casual": 0.99,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 1,
+     "solution": 24,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level024",
+    "levelId": "c0024",
+    "difficulty": 1,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      0,
+      0
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       6,
+       0,
+       3
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 7
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       1,
+       7,
+       6
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       2,
+       2,
+       7
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       8,
+       8,
+       0
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 2
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       4,
+       6,
+       7
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       8,
+       8,
+       3,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 1
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       3,
+       3,
+       7
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       6,
+       1,
+       2
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Hard",
+    "challenge": "3 House, 8 container đầy, sàn 6 ô (có 1 ô kẹp giữa 2 container trên): mở House theo đúng thứ tự.",
+    "report": {
+     "w": {
+      "newbie": 0.05,
+      "casual": 0.14,
+      "skilled": 0.23333333333333334,
+      "expert": 1
+     },
+     "D": 50,
+     "solution": 35,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level025",
+    "levelId": "c0025",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       8,
+       3,
+       6,
+       1
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       1,
+       6
+      ],
+      "hidden": [
+       0,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 8
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       0,
+       3,
+       8
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       2,
+       0
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       7,
+       7,
+       4
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       0,
+       1,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       7,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       7,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 0,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       8,
+       8,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 0
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "2 House + 4 chỗ trống, có container dưới nằm giữa sàn (mở lên hàng trên).",
+    "report": {
+     "w": {
+      "newbie": 0.69,
+      "casual": 0.85,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 6,
+     "solution": 36,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level026",
+    "levelId": "c0026",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       3,
+       8,
+       5
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       0,
+       1,
+       7
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       7,
+       6,
+       5
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 4
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       0,
+       4,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       8,
+       8,
+       4
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 3,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       0,
+       7,
+       5
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       6,
+       5,
+       4
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       8,
+       3,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 5
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       7,
+       2,
+       3
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "9 màu, 9 container đầy, 2 House, sàn 10 ô.",
+    "report": {
+     "w": {
+      "newbie": 0.55,
+      "casual": 0.93,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 6,
+     "solution": 41,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 2
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level027",
+    "levelId": "c0027",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       8,
+       0,
+       5
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       5,
+       0
+      ],
+      "hidden": [
+       0,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       1,
+       8,
+       5
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       7,
+       7,
+       6
+      ],
+      "hidden": [
+       0,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       7,
+       3,
+       6,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 3,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       8,
+       6
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       3,
+       3
+      ],
+      "hidden": [
+       0,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       4,
+       8
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 7
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       7,
+       5,
+       4
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 3,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       1
+      ],
+      "hidden": [
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Easy",
+    "challenge": "Level nghỉ: 10 container, 8 chỗ trống, 1 House, sàn 10 ô.",
+    "report": {
+     "w": {
+      "newbie": 0.99,
+      "casual": 1,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 0,
+     "solution": 27,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level028",
+    "levelId": "c0028",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       2,
+       4,
+       5
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 1
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       7,
+       7,
+       8
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       7,
+       3,
+       5,
+       3
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       2,
+       8,
+       6
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       7,
+       0,
+       4
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 2
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       8,
+       0,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       4,
+       3,
+       8
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 0,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       2,
+       5,
+       6
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 8
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       3,
+       0,
+       4
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "3 House nối chuỗi: màu mở House này nằm trong House khác.",
+    "report": {
+     "w": {
+      "newbie": 0.53,
+      "casual": 0.79,
+      "skilled": 0.9833333333333333,
+      "expert": 1
+     },
+     "D": 9,
+     "solution": 36,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level029",
+    "levelId": "c0029",
+    "difficulty": 2,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       7,
+       8,
+       4,
+       7
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 1
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       6,
+       2,
+       1
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       6,
+       6,
+       3
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       2,
+       3,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 8
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 3,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       8,
+       8,
+       7,
+       5
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       7,
+       6,
+       5
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       0,
+       4,
+       3
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 5
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       5,
+       1,
+       3
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 6
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 3,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       8,
+       4,
+       4,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Super Hard",
+    "challenge": "Rất khó: 9 container đầy, 4 House, sàn chỉ 6 ô. Phải mở House sớm để có chỗ thở.",
+    "report": {
+     "w": {
+      "newbie": 0,
+      "casual": 0,
+      "skilled": 0,
+      "expert": 0.6
+     },
+     "D": 76,
+     "solution": 35,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 8
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level030",
+    "levelId": "c0030",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       8,
+       4,
+       5,
+       8
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       7,
+       1,
+       0
+      ],
+      "hidden": [
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 5
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       1,
+       3,
+       8
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       0
+      ],
+      "hidden": [
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       3,
+       4,
+       4
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       7,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       3,
+       8,
+       5
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 2
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 0,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       2
+      ],
+      "hidden": [
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       1,
+       4
+      ],
+      "hidden": [
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       7,
+       7,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "Sàn 1 hàng 5 ô nhưng 10 container nhiều chỗ trống (giống Level041); 2 House.",
+    "report": {
+     "w": {
+      "newbie": 0.42,
+      "casual": 0.72,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 11,
+     "solution": 27,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level031",
+    "levelId": "c0031",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       7,
+       8,
+       8
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       6,
+       5,
+       0
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 7
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       1,
+       5,
+       6
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       4,
+       5,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 1
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       3,
+       7,
+       8
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 3,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       3,
+       8,
+       3
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       4,
+       7,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 0,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       7,
+       2,
+       5,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 3
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 3,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       0,
+       0,
+       3
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "3 House, buddy ẩn xen kẽ; sàn bậc thang 9 ô.",
+    "report": {
+     "w": {
+      "newbie": 0.32,
+      "casual": 0.64,
+      "skilled": 0.9,
+      "expert": 1
+     },
+     "D": 17,
+     "solution": 32,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level032",
+    "levelId": "c0032",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       5,
+       2,
+       7
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       8,
+       7,
+       5,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       4,
+       5
+      ],
+      "hidden": [
+       0,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       3,
+       4,
+       7
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       4,
+       8
+      ],
+      "hidden": [
+       0,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       3,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       7,
+       2,
+       5
+      ],
+      "hidden": [
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 0,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       0
+      ],
+      "hidden": [
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       8,
+       8,
+       0
+      ],
+      "hidden": [
+       0,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       0,
+       0
+      ],
+      "hidden": [
+       0,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Easy",
+    "challenge": "Level nghỉ: 10 container, 8 chỗ trống, sàn 10 ô, không House.",
+    "report": {
+     "w": {
+      "newbie": 0.96,
+      "casual": 1,
+      "skilled": 1,
+      "expert": 1
+     },
+     "D": 0,
+     "solution": 25,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level033",
+    "levelId": "c0033",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       0,
+       3,
+       5
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       2,
+       8,
+       4
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       1,
+       8,
+       4
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 0
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       8,
+       5,
+       7
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       2,
+       7,
+       3
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       4,
+       7,
+       6
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 2
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       2,
+       6,
+       7
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       8,
+       1,
+       2
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 5
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       1,
+       0,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "3 House, có container trên thụt xuống giữa sàn; sàn 9 ô.",
+    "report": {
+     "w": {
+      "newbie": 0.28,
+      "casual": 0.51,
+      "skilled": 0.9666666666666667,
+      "expert": 1
+     },
+     "D": 18,
+     "solution": 39,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level034",
+    "levelId": "c0034",
+    "difficulty": 1,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       7,
+       0,
+       7
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 4
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       7,
+       6,
+       3,
+       2
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       3,
+       8,
+       3
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       7,
+       3,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 6
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       8,
+       1,
+       0,
+       2
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       8,
+       4,
+       8,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       5,
+       6,
+       4
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 2
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       5,
+       4,
+       5
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 8
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       2,
+       1,
+       6
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Hard",
+    "challenge": "4 House, 9 container đầy, sàn 7 ô có 1 nhánh đi xuống (giống Level034).",
+    "report": {
+     "w": {
+      "newbie": 0.08,
+      "casual": 0.13,
+      "skilled": 0.75,
+      "expert": 1
+     },
+     "D": 34,
+     "solution": 36,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level035",
+    "levelId": "c0035",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       6,
+       5,
+       3
+      ],
+      "hidden": [
+       1,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       1,
+       3,
+       1
+      ],
+      "hidden": [
+       1,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       2,
+       3,
+       7
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 3,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       4,
+       0,
+       8
+      ],
+      "hidden": [
+       1,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       6,
+       6,
+       0
+      ],
+      "hidden": [
+       1,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       4,
+       7,
+       1
+      ],
+      "hidden": [
+       1,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       2,
+       7,
+       5
+      ],
+      "hidden": [
+       1,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 0,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       8,
+       0,
+       8,
+       7
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 3,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       1,
+       8,
+       6
+      ],
+      "hidden": [
+       1,
+       1,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "Không House nhưng buddy ẩn sâu (chỉ 2 con gần miệng hiện): 9 màu, sàn 10 ô.",
+    "report": {
+     "w": {
+      "newbie": 0.55,
+      "casual": 0.89,
+      "skilled": 0.9833333333333333,
+      "expert": 1
+     },
+     "D": 7,
+     "solution": 37,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 5
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level036",
+    "levelId": "c0036",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       5,
+       2,
+       3
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       2,
+       6,
+       6
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       1,
+       6,
+       5
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 2
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       3,
+       2,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       8,
+       0,
+       7,
+       7
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 3
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       7,
+       3,
+       5
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       7,
+       8,
+       8,
+       4
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 5
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       1,
+       8,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       5,
+       0,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "3 House chuỗi, sàn 8 ô hình bậc thang.",
+    "report": {
+     "w": {
+      "newbie": 0.18,
+      "casual": 0.39,
+      "skilled": 0.9166666666666666,
+      "expert": 1
+     },
+     "D": 23,
+     "solution": 33,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 3
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level037",
+    "levelId": "c0037",
+    "difficulty": 1,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       1,
+       8,
+       1
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 0
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       7,
+       7,
+       4
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 0
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       0,
+       8,
+       2
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       5,
+       2,
+       3
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       7,
+       5,
+       2,
+       7
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 0
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 3,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       6,
+       1,
+       5
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 0
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       6,
+       8,
+       5
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 0
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 0,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       8,
+       3,
+       3,
+       0
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 1,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       0,
+       1,
+       6
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Hard",
+    "challenge": "5 House cùng mở bằng 1 màu (giống Level039): tìm và gom màu chìa khóa trước, sàn 6 ô.",
+    "report": {
+     "w": {
+      "newbie": 0,
+      "casual": 0.09,
+      "skilled": 0.26666666666666666,
+      "expert": 0.8333333333333334
+     },
+     "D": 57,
+     "solution": 35,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 16
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level038",
+    "levelId": "c0038",
+    "difficulty": 0,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -3,
+      0
+     ],
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      -3,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -3,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       8,
+       11,
+       4
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       7,
+       6,
+       3
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       8,
+       7,
+       5
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 11
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       2,
+       1,
+       11,
+       4
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       8,
+       6,
+       11,
+       8
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       7,
+       3,
+       3
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 0
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 3,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       11,
+       1,
+       0
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       2,
+       1,
+       0
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 8
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       7,
+       4,
+       0,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       2,
+       4,
+       5
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 1
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Normal",
+    "challenge": "10 màu (thêm màu 11), 4 House, sàn 9 ô dài (giống Level038).",
+    "report": {
+     "w": {
+      "newbie": 0.1,
+      "casual": 0.35,
+      "skilled": 0.9333333333333333,
+      "expert": 1
+     },
+     "D": 24,
+     "solution": 38,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level039",
+    "levelId": "c0039",
+    "difficulty": 2,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       8,
+       0,
+       6,
+       6
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 7
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       3,
+       2,
+       11
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       4,
+       11,
+       2,
+       7
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 3
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       7,
+       7,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 11
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       6,
+       4,
+       5
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 3,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       7,
+       1,
+       5
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 2
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       4,
+       8,
+       11
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -1,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       8,
+       8,
+       1
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 6
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       1,
+       5,
+       4
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 0
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 3,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       6,
+       2,
+       11
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Super Hard",
+    "challenge": "Rất khó: 10 container đầy, 6 House, sàn 7 ô. Chỉ 4 container mở lúc đầu.",
+    "report": {
+     "w": {
+      "newbie": 0.01,
+      "casual": 0.02,
+      "skilled": 0.31666666666666665,
+      "expert": 0.4666666666666667
+     },
+     "D": 71,
+     "solution": 41,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 3
+    }
+   }
+  },
+  {
+   "level": {
+    "name": "Level040",
+    "levelId": "c0040",
+    "difficulty": 1,
+    "levelDuration": 0,
+    "version": 3,
+    "waitingCells": [
+     [
+      -3,
+      0
+     ],
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      -3,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "holes": [],
+    "containers": [
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -3,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       11,
+       5,
+       7,
+       8
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       6,
+       0,
+       11
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 2
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": -1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       5,
+       11,
+       8
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 1,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       5,
+       3,
+       2,
+       1
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 2,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       7,
+       3,
+       11,
+       6
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 4
+       }
+      ]
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 3,
+      "y": -1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       7,
+       4,
+       8,
+       0
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 0,
+      "cell": 0,
+      "x": 0,
+      "y": 0,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       6,
+       4,
+       2,
+       6
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": -2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       0,
+       2,
+       1,
+       2
+      ],
+      "hidden": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 5
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 2,
+      "y": 1,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       3,
+       3,
+       8,
+       7
+      ],
+      "hidden": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": [
+       {
+        "type": "CurtainFeatureData",
+        "UnlockColorIndex": 6
+       }
+      ]
+     },
+     {
+      "side": 1,
+      "cell": 0,
+      "x": 0,
+      "y": 2,
+      "offset": 0,
+      "offsetSide": 0,
+      "pets": [
+       1,
+       4,
+       0,
+       4
+      ],
+      "hidden": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "keyColors": [],
+      "keyColorIndex": -1,
+      "keyPetIndex": -1,
+      "features": []
+     }
+    ]
+   },
+   "meta": {
+    "tier": "Hard",
+    "challenge": "Level cuối: 10 màu, 4 House, container thụt giữa sàn, sàn 9 ô.",
+    "report": {
+     "w": {
+      "newbie": 0.07,
+      "casual": 0.11,
+      "skilled": 0.65,
+      "expert": 1
+     },
+     "D": 38,
+     "solution": 39,
+     "tries": "100 / 100 / 60 / 30 games",
+     "seed": 1
+    }
+   }
+  }
+ ]
+}

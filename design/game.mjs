@@ -1,9 +1,9 @@
-// node design/game20.mjs — playtests the game's own levels 1-20 (design/game20/) and puts them in place of built-in levels 1-20.
+// node design/game.mjs — playtests the game's own levels (design/game/) and makes them the built-in levels (then run design/merge.mjs).
 import fs from 'fs';
 import {normalize, serialize, check, stats} from '../src/format.js';
 import {playtest, bandMiss, TIERS, TIER_VN} from './lib.mjs';
 import {TRIES, BOTS} from '../src/bots.js';
-const dir = new URL('./game20/', import.meta.url);
+const dir = new URL('./game/', import.meta.url);
 const TIER = ['Normal', 'Hard', 'Super Hard'];
 const out = [];
 for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {
@@ -17,4 +17,4 @@ for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {
   const challenge = `Level gốc của game (difficulty ${lv.difficulty}): ${parts.join(', ')}. Bot xếp vào mức ${TIER_VN[fit]}.`;
   out.push({n: +f.match(/\d+/)[0], tier, fit, challenge, seed: 0, miss: bandMiss(tier, t.w), test: t, level: lv, source: 'game'});
 }
-fs.writeFileSync(new URL('./out/part_game20.json', import.meta.url), JSON.stringify(out));
+fs.writeFileSync(new URL('./out/part_game.json', import.meta.url), JSON.stringify(out));

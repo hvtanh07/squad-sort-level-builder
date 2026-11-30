@@ -1,6 +1,6 @@
 # Squad Sort Level Builder
 
-A level builder for Squad Sort, built on the rules in the [Squad Sort GDD](https://hvtanh07.github.io/gdd-squad-sort/) and on the game's own level files (version 3). 40 levels are built in: Level001 – Level020 are the game's own level files (`design/game20/`, playtested by `node design/game20.mjs`), and Level021 – Level040 are designed levels. The 12 sample levels from the game (Level030 – Level041) are kept in `src/data/samples.json` (Import → **Add the 12 sample levels** to look at them) and in `tests/fixtures/`.
+A level builder for Squad Sort, built on the rules in the [Squad Sort GDD](https://hvtanh07.github.io/gdd-squad-sort/) and on the game's own level files (version 3). The 40 built-in levels (Level001 – Level040) are the game's own level files, kept byte for byte in `design/game/` and playtested by `node design/game.mjs`. The 40 levels designed earlier stay in `design/levels40.mjs` and `design/out/part_*.json` but are no longer built in. The 12 sample levels from the game (Level030 – Level041) are kept in `src/data/samples.json` (Import → **Add the 12 sample levels** to look at them) and in `tests/fixtures/`.
 
 **Tool:** https://hvtanh07.github.io/squad-sort-level-builder/
 
@@ -88,7 +88,7 @@ The sample levels (`node design/samples.mjs`): the Normal ones score D 1–28 (L
 
 `design/levels40.mjs` holds each level's tier and challenge (written first), then the layout and parameters that make that challenge. `node design/run.mjs [from] [to] [seeds]` fills the containers from seeds, keeps the first filling whose win rates fall in the tier's band, and writes `design/out/part_*.json`; `node design/merge.mjs` joins them into `src/data/levels.json` (the built-in levels) and `design/out/report.json`.
 
-Levels 1–20 come from the game as they are (Hard at 14, Super Hard at 19, from their `difficulty` field). Levels 21–40 come from `design/levels40.mjs`: Hard at 24, 34, 37, 40; Super Hard at 29, 39. Built-in levels 1–20 keep their tier from the file even where the bots score them easier (the report shows the bots' tier beside it).
+Built-in levels keep the tier of their `difficulty` field (Hard at 14, 24, 34; Super Hard at 19, 29, 39) even where the bots score them differently; the report shows the bots' tier beside it. To build in the designed levels again, run `node design/run.mjs` for them and `node design/merge.mjs` (the newest part file wins per level).
 
 Layout notation in `levels40.mjs`: rows of 3-character cells, `T4` top container with 4 buddies, `B3` bottom container with 3, lowercase `t`/`b` = House, `.` floor tile, `__` nothing.
 
@@ -101,5 +101,5 @@ Layout notation in `levels40.mjs`: rows of 3-character cells, `T4` top container
 - `src/bots.js`: the 4 bots, the solver and the difficulty score.
 - `src/render.js`: draws a level as SVG.
 - `src/data/levels.json`: the 40 built-in levels with their design notes and bot results. `src/data/samples.json`: the 12 sample levels.
-- `design/`: the game's levels 1–20 (`game20/`), the designed levels as code (`levels40.mjs`, levels 21–40 are used) and the playtest scripts.
+- `design/`: the game's 40 levels (`game/`), the earlier designed levels as code (`levels40.mjs`) and the playtest scripts.
 - `tests/`: Vitest tests.

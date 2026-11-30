@@ -69,3 +69,32 @@ describe('elements (GDD 1.4)', () => {
     expect(won(st)).toBe(true);
   });
 });
+
+describe('Locked and Restricted Containers (GDD 30 Nov 2026)', () => {
+  it('a Locked Container cannot be selected or entered until enough squads clear', async () => {
+    const {setLock} = await import('../src/format.js');
+    const lv = level([{x: -1, y: -1, pets: [R, R, R]}, {x: 1, y: -1, pets: [G, R]}, {x: 0, y: -1, pets: [G, G, G]}]);
+    setLock(lv.containers[2], 1);
+    let st = newGame(lv);
+    expect(moves(st).some(m => m.a === 2 || m.b === 2)).toBe(false);
+    const o = go(lv, st, {t: 'cc', a: 1, b: 0}); // red squad clears
+    expect(o.ev.map(e => e.e)).toEqual(expect.arrayContaining(['clear', 'crack', 'thaw']));
+    expect(o.st.c[2].lock).toBe(0);
+    expect(moves(o.st).some(m => m.t === 'cc' && m.a === 1 && m.b === 2)).toBe(true); // green may now join
+  });
+  it('a Restricted Container never takes its blocked color, but its own group can walk out', async () => {
+    const {setBan} = await import('../src/format.js');
+    const lv = level([{x: -1, y: -1, pets: [B, R]}, {x: 1, y: -1, pets: []}, {x: 0, y: -1, pets: [Y]}]);
+    setBan(lv.containers[1], R);
+    const ms = moves(newGame(lv));
+    expect(ms.some(m => m.b === 1 && m.a === 0)).toBe(false);
+    expect(ms.some(m => m.b === 1 && m.a === 2)).toBe(true);
+  });
+  it('check: a Restricted Container must not hold its blocked color, a counter must be reachable', async () => {
+    const {setBan, setLock, check} = await import('../src/format.js');
+    const lv = level([{x: -1, y: -1, pets: [R, R, R, R]}, {x: 1, y: -1, pets: [G, G, G, G]}]);
+    setBan(lv.containers[0], R); setLock(lv.containers[1], 2);
+    const msgs = check(lv).filter(i => i.lvl === 'bad').map(i => i.msg).join(' ');
+    expect(msgs).toMatch(/Restricted #0/); expect(msgs).toMatch(/Locked #1/);
+  });
+});

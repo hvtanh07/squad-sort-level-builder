@@ -55,6 +55,8 @@ From the GDD, sections 1.1, 1.2 and 1.4:
 - Floor → container: the whole floor group of that color, up to the free spaces.
 - 4 of one color in a container = squad: the container clears and leaves the board (seen in the gameplay video).
 - Hidden buddy: shows its color when it becomes the front buddy.
+- Locked Container (`LockedFeatureData`, `Count`): frozen under ice; cannot be selected or entered; each squad cleared anywhere lowers the counter by 1; at 0 it works as normal.
+- Restricted Container (`RestrictedFeatureData`, `BlockColorIndex`): its blocked color can never enter; its own front group can still walk out. **The JSON names of both elements are a guess** (no game file has them yet); change them in `src/format.js`.
 - House: closed until the squad of `UnlockColorIndex` clears. **Assumption:** all Houses of that color open together (Level039 has 6 Houses that all open on color 1).
 - Win: every buddy is in a cleared squad (empty containers may stay; Level030 has 4 empty spaces). Lose: no legal move left.
 - Undo rewinds one move. Remove: tap a buddy you can see, its container is filled with that color by swapping, and clears (GDD 1.5).
@@ -88,7 +90,7 @@ The sample levels (`node design/samples.mjs`): the Normal ones score D 1–28 (L
 
 `design/levels40.mjs` holds each level's tier and challenge (written first), then the layout and parameters that make that challenge. `node design/run.mjs [from] [to] [seeds]` fills the containers from seeds, keeps the first filling whose win rates fall in the tier's band, and writes `design/out/part_*.json`; `node design/merge.mjs` joins them into `src/data/levels.json` (the built-in levels) and `design/out/report.json`.
 
-Built-in levels keep the tier of their `difficulty` field (Hard at 14, 24, 34; Super Hard at 19, 29, 39) even where the bots score them differently; the report shows the bots' tier beside it. To build in the designed levels again, run `node design/run.mjs` for them and `node design/merge.mjs` (the newest part file wins per level).
+Built-in levels keep the tier of their `difficulty` field (Hard at 14, 24, 34; Super Hard at 19, 29, 39) even where the bots score them differently; the report shows the bots' tier beside it. Levels 25–40 also get the two new elements: `node design/elements.mjs [from] [to]` tries every place an element can go on the game's level, keeps the ones that are solvable and where Skilled and Expert still win as before, and picks the one that raises D the most; `node design/elements-fit.mjs N` tries pairing an element with one floor change; `node design/elements-part.mjs` writes the changed files to `design/game-elements/` and a part file for `merge.mjs`. To build in the designed levels again, run `node design/run.mjs` for them and `node design/merge.mjs` (the newest part file wins per level).
 
 Layout notation in `levels40.mjs`: rows of 3-character cells, `T4` top container with 4 buddies, `B3` bottom container with 3, lowercase `t`/`b` = House, `.` floor tile, `__` nothing.
 

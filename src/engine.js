@@ -1,10 +1,10 @@
 // Squad Sort rules (GDD 1.1, 1.2, 1.4). Pure functions, shared by the play test, the bots and the design scripts.
 //
-// State: {c: [{s: colors bottom→front, h: hidden flags, cur: house color or -1 (open), gone}], f: floor tiles (color or null)}
+// State: {c: [{s: colors bottom→front, h: hidden flags, cur: house color or -1 (open), lock: ice counter (0 = none), ban: blocked color or -1, gone}], f: floor tiles (color or null)}
 // A move: {t: 'out', a}  front group of container a walks onto the floor
 //         {t: 'cc', a, b} front group of a walks into container b (needs a free floor tile; picks up the same color from the floor)
 //         {t: 'in', col, b} the floor group of color col walks into container b
-import {CAP, doorOf, curtainOf} from './format.js';
+import {CAP, doorOf, curtainOf, lockOf, banOf} from './format.js';
 
 export const RULES = [
   'Tap a container: its front group (same color at the opening) is selected. Hidden “?” buddies and closed Houses cannot be selected.',
@@ -15,6 +15,8 @@ export const RULES = [
   '4 buddies of one color in a container = squad: the container clears and leaves the board.',
   'Hidden buddy: shows its color when it becomes the front buddy.',
   'House (CurtainFeatureData): closed until the squad of UnlockColorIndex clears; then it opens as a normal container. All houses of that color open together.',
+  'Locked Container: frozen under ice with a counter. It cannot be selected and nothing can enter it; its buddies can be seen. Each squad that clears anywhere lowers the counter by 1; at 0 the ice breaks and it works as normal.',
+  'Restricted Container: buddies of its blocked color can never enter it; other colors follow the entry rule, and its own front group can still walk out. The block lasts the whole level.',
   'Win: every buddy is in a cleared squad (empty containers may stay). Lose: no legal move left (floor full and no group fits anywhere, or only closed/hidden options).'
 ];
 
@@ -38,19 +40,28 @@ export function geometry(lv) {
 }
 
 export function newGame(lv) {
-  const st = {c: lv.containers.map(k => ({s: [...k.pets], h: k.pets.map((_, i) => !!k.hidden[i]), cur: curtainOf(k), gone: false})), f: new Array(lv.waitingCells.length).fill(null)};
-  for (const k of st.c) if (k.cur < 0) reveal(k);
+  const st = {c: lv.containers.map(k => ({s: [...k.pets], h: k.pets.map((_, i) => !!k.hidden[i]), cur: curtainOf(k), lock: lockOf(k), ban: banOf(k), gone: false})), f: new Array(lv.waitingCells.length).fill(null)};
+  for (const k of st.c) if (k.cur < 0 && !k.lock) reveal(k);
   return st;
 }
-export const clone = st => ({c: st.c.map(k => ({s: k.s.slice(), h: k.h.slice(), cur: k.cur, gone: k.gone})), f: st.f.slice()});
+export const clone = st => ({c: st.c.map(k => ({s: k.s.slice(), h: k.h.slice(), cur: k.cur, lock: k.lock || 0, ban: k.ban ?? -1, gone: k.gone})), f: st.f.slice()});
 const reveal = k => { if (k.s.length) k.h[k.s.length - 1] = false; };
-export const isOpen = k => !k.gone && k.cur < 0;
+export const isOpen = k => !k.gone && k.cur < 0 && !k.lock;
 export const top = k => k.s[k.s.length - 1];
 export function run(k) { let n = 0; const c = top(k); for (let i = k.s.length - 1; i >= 0 && k.s[i] === c && !k.h[i]; i--) n++; return n; }
-export const accepts = (k, col) => isOpen(k) && k.s.length < CAP && (k.s.length === 0 || top(k) === col);
+export const accepts = (k, col) => isOpen(k) && k.ban !== col && k.s.length < CAP && (k.s.length === 0 || top(k) === col);
 export const freeTiles = st => { let n = 0; for (const v of st.f) if (v === null) n++; return n; };
-export const won = st => st.c.every(k => k.gone || (!k.s.length && k.cur < 0)) && st.f.every(v => v === null);
+export const won = st => st.c.every(k => k.gone || !k.s.length) && st.f.every(v => v === null);
 export function floorColors(st) { const m = new Map(); for (const v of st.f) if (v !== null) m.set(v, (m.get(v) || 0) + 1); return m; }
+
+// A squad of `col` cleared: houses of that color open, every frozen container loses 1 from its counter.
+export function onClear(st, col, ev) {
+  st.c.forEach((h, j) => {
+    if (h.gone) return;
+    if (h.cur === col) { h.cur = -1; if (!h.lock) reveal(h); ev.push({e: 'open', k: j, col}); }
+    if (h.lock > 0) { h.lock--; ev.push({e: 'crack', k: j, n: h.lock}); if (!h.lock) { if (h.cur < 0) reveal(h); ev.push({e: 'thaw', k: j}); } }
+  });
+}
 
 export function moves(st) {
   const out = [], free = freeTiles(st);
@@ -75,7 +86,7 @@ export function apply(G, st0, m) {
     const k = st.c[b];
     if (k.s.length === CAP && k.s.every(v => v === k.s[0])) {
       const col = k.s[0]; k.gone = true; ev.push({e: 'clear', k: b, col});
-      st.c.forEach((h, j) => { if (!h.gone && h.cur === col) { h.cur = -1; reveal(h); ev.push({e: 'open', k: j, col}); } });
+      onClear(st, col, ev);
     }
   };
   if (m.t === 'out') {
@@ -100,7 +111,7 @@ export function apply(G, st0, m) {
 // Key of a state for search: containers are interchangeable except for their house color, floor tiles by count.
 export function keyOf(st) {
   const ks = [];
-  for (const k of st.c) if (!k.gone) ks.push((k.cur >= 0 ? 'H' + k.cur + ':' : '') + k.s.join(','));
+  for (const k of st.c) if (!k.gone) ks.push((k.cur >= 0 ? 'H' + k.cur + ':' : '') + (k.lock ? 'L' + k.lock + ':' : '') + (k.ban >= 0 ? 'B' + k.ban + ':' : '') + k.s.join(','));
   ks.sort();
   const fc = [...floorColors(st)].sort((a, b) => a[0] - b[0]).map(([c, n]) => c + 'x' + n).join(',');
   return ks.join('|') + '/' + fc;
@@ -120,7 +131,7 @@ export function removeBooster(G, st0, pick) {
   if (pick.k !== undefined) { const k = st.c[pick.k]; if (!isOpen(k) || !k.s.length) return null; col = top(k); t = pick.k; }
   else {
     col = st.f[pick.floor]; if (col === null || col === undefined) return null;
-    let best = -1; st.c.forEach((k, i) => { if (!isOpen(k)) return; const n = k.s.filter(v => v === col).length; if (n > best) { best = n; t = i; } });
+    let best = -1; st.c.forEach((k, i) => { if (!isOpen(k) || k.ban === col) return; const n = k.s.filter(v => v === col).length; if (n > best) { best = n; t = i; } });
     if (t === undefined) return null;
   }
   const T = st.c[t];
@@ -146,7 +157,7 @@ export function removeBooster(G, st0, pick) {
   st.c.forEach(k => { if (isOpen(k)) reveal(k); });
   if (T.s.length === CAP && T.s.every(v => v === col)) {
     T.gone = true; ev.push({e: 'clear', k: t, col});
-    st.c.forEach((h, j) => { if (!h.gone && h.cur === col) { h.cur = -1; reveal(h); ev.push({e: 'open', k: j, col}); } });
+    onClear(st, col, ev);
   }
   return {st, ev};
 }

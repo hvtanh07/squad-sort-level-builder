@@ -4,6 +4,10 @@
 
 export const CAP = 4; // every container holds up to 4 buddies (GDD 1.2)
 export const CURTAIN = 'CurtainFeatureData';
+// Locked Container and Restricted Container (GDD, 30 Nov 2026). No game file has them yet, so these names are a guess:
+// change them here only. Locked: {type: LOCKED, [LOCK_FIELD]: counter}. Restricted: {type: RESTRICTED, [BAN_FIELD]: color}.
+export const LOCKED = 'LockedFeatureData', LOCK_FIELD = 'Count';
+export const RESTRICTED = 'RestrictedFeatureData', BAN_FIELD = 'BlockColorIndex';
 export const SIDE = {TOP: 0, BOTTOM: 1};
 
 // Buddy colors. 0-7 follow the GDD color list (3.2); 8-11 are seen in the level files but have no name in the GDD yet.
@@ -50,6 +54,12 @@ export function setCurtain(k, color) {
   k.features = (k.features || []).filter(f => f.type !== CURTAIN);
   if (color >= 0) k.features.push({type: CURTAIN, UnlockColorIndex: color});
 }
+const featVal = (k, type, field, none) => { const f = (k.features || []).find(f => f.type === type); return f ? f[field] : none; };
+const setFeat = (k, type, field, v, on) => { k.features = (k.features || []).filter(f => f.type !== type); if (on) k.features.push({type, [field]: v}); };
+export const lockOf = k => featVal(k, LOCKED, LOCK_FIELD, 0);
+export const setLock = (k, n) => setFeat(k, LOCKED, LOCK_FIELD, n, n > 0);
+export const banOf = k => featVal(k, RESTRICTED, BAN_FIELD, -1);
+export const setBan = (k, c) => setFeat(k, RESTRICTED, BAN_FIELD, c, c >= 0);
 // The floor tile in front of a container's opening: top containers open down (+y), bottom ones open up (-y).
 export const doorOf = k => [k.x, k.y + (k.side === SIDE.TOP ? 1 : -1)];
 
@@ -99,16 +109,34 @@ export function check(lv) {
     if (!total) out.push({lvl: 'bad', msg: `House #${h.i} opens on ${colorName(h.c)}, but the level has no ${colorName(h.c)} buddies.`, k: h.i});
     else if (open === 0) out.push({lvl: 'warn', msg: `House #${h.i}: every ${colorName(h.c)} buddy starts inside a closed house. Check that another house opens first.`, k: h.i});
   }
+  // Locked and Restricted Containers (GDD rules)
+  const locks = lv.containers.map((k, i) => ({i, n: lockOf(k)})).filter(l => l.n > 0);
+  for (const l of locks) {
+    const k = lv.containers[l.i];
+    if (curtainOf(k) >= 0) out.push({lvl: 'bad', msg: `Container #${l.i} is both a House and a Locked Container.`, k: l.i});
+    // squads that can clear while this one is still frozen: colors with no buddy in a container frozen at least as long
+    const frozen = new Set(); for (const o of locks) if (o.n >= l.n) for (const p of lv.containers[o.i].pets) frozen.add(p);
+    const free = [...count.keys()].filter(c => !frozen.has(c)).reduce((n, c) => n + Math.floor(count.get(c) / CAP), 0);
+    if (l.n > free) out.push({lvl: 'bad', msg: `Locked #${l.i}: counter ${l.n} is higher than the ${free} squads that can clear without the frozen buddies.`, k: l.i});
+  }
+  lv.containers.forEach((k, i) => {
+    const b = banOf(k); if (b < 0) return;
+    if (k.pets.includes(b)) out.push({lvl: 'bad', msg: `Restricted #${i} blocks ${colorName(b)} but holds ${colorName(b)} at the start.`, k: i});
+    if (!count.has(b)) out.push({lvl: 'warn', msg: `Restricted #${i} blocks ${colorName(b)}, which is not in the level.`, k: i});
+  });
+  for (const c of count.keys()) if (lv.containers.every(k => banOf(k) === c)) out.push({lvl: 'bad', msg: `${colorName(c)} has no container it may enter.`});
   const pets = lv.containers.reduce((n, k) => n + k.pets.length, 0);
   if (pets > lv.containers.length * CAP) out.push({lvl: 'bad', msg: 'More buddies than container spaces.'});
   return out;
 }
 
 export function stats(lv) {
-  const colors = new Set(), n = {pets: 0, hidden: 0, houses: 0, space: 0};
+  const colors = new Set(), n = {pets: 0, hidden: 0, houses: 0, space: 0, locked: 0, restricted: 0};
   for (const k of lv.containers) {
     k.pets.forEach((p, i) => { colors.add(p); n.pets++; if (k.hidden[i]) n.hidden++; });
     if (curtainOf(k) >= 0) n.houses++;
+    if (lockOf(k) > 0) n.locked++;
+    if (banOf(k) >= 0) n.restricted++;
     n.space += CAP - k.pets.length;
   }
   return {...n, colors: colors.size, containers: lv.containers.length, floor: lv.waitingCells.length};

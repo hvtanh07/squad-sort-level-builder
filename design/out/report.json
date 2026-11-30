@@ -9,6 +9,8 @@
   "hidden": 0,
   "houses": 0,
   "space": 4,
+  "locked": 0,
+  "restricted": 0,
   "colors": 1,
   "containers": 2,
   "floor": 8,
@@ -34,6 +36,8 @@
   "hidden": 0,
   "houses": 0,
   "space": 4,
+  "locked": 0,
+  "restricted": 0,
   "colors": 2,
   "containers": 3,
   "floor": 8,
@@ -59,6 +63,8 @@
   "hidden": 0,
   "houses": 0,
   "space": 4,
+  "locked": 0,
+  "restricted": 0,
   "colors": 3,
   "containers": 4,
   "floor": 8,
@@ -84,6 +90,8 @@
   "hidden": 0,
   "houses": 0,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 3,
   "containers": 3,
   "floor": 8,
@@ -109,6 +117,8 @@
   "hidden": 0,
   "houses": 0,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 4,
   "containers": 4,
   "floor": 10,
@@ -134,6 +144,8 @@
   "hidden": 0,
   "houses": 0,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 5,
   "containers": 5,
   "floor": 11,
@@ -159,6 +171,8 @@
   "hidden": 0,
   "houses": 0,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 6,
   "containers": 6,
   "floor": 8,
@@ -184,6 +198,8 @@
   "hidden": 12,
   "houses": 0,
   "space": 4,
+  "locked": 0,
+  "restricted": 0,
   "colors": 6,
   "containers": 7,
   "floor": 12,
@@ -209,6 +225,8 @@
   "hidden": 12,
   "houses": 0,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 6,
   "containers": 6,
   "floor": 7,
@@ -234,6 +252,8 @@
   "hidden": 6,
   "houses": 0,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 7,
   "containers": 7,
   "floor": 12,
@@ -259,6 +279,8 @@
   "hidden": 9,
   "houses": 0,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 7,
   "containers": 7,
   "floor": 14,
@@ -284,6 +306,8 @@
   "hidden": 9,
   "houses": 0,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 8,
   "containers": 8,
   "floor": 9,
@@ -309,6 +333,8 @@
   "hidden": 10,
   "houses": 0,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 8,
   "containers": 8,
   "floor": 13,
@@ -334,6 +360,8 @@
   "hidden": 18,
   "houses": 0,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 8,
   "containers": 8,
   "floor": 6,
@@ -359,6 +387,8 @@
   "hidden": 12,
   "houses": 0,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 7,
   "containers": 7,
   "floor": 8,
@@ -384,6 +414,8 @@
   "hidden": 15,
   "houses": 0,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 8,
   "containers": 8,
   "floor": 11,
@@ -409,6 +441,8 @@
   "hidden": 17,
   "houses": 0,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 8,
   "containers": 8,
   "floor": 8,
@@ -434,6 +468,8 @@
   "hidden": 12,
   "houses": 0,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 9,
   "containers": 9,
   "floor": 10,
@@ -459,6 +495,8 @@
   "hidden": 18,
   "houses": 0,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 9,
   "containers": 9,
   "floor": 7,
@@ -484,6 +522,8 @@
   "hidden": 0,
   "houses": 3,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 5,
   "containers": 5,
   "floor": 10,
@@ -509,6 +549,8 @@
   "hidden": 0,
   "houses": 4,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 6,
   "containers": 6,
   "floor": 9,
@@ -534,6 +576,8 @@
   "hidden": 0,
   "houses": 1,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 7,
   "containers": 7,
   "floor": 10,
@@ -559,6 +603,8 @@
   "hidden": 0,
   "houses": 5,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 8,
   "containers": 8,
   "floor": 9,
@@ -584,6 +630,8 @@
   "hidden": 6,
   "houses": 4,
   "space": 0,
+  "locked": 0,
+  "restricted": 0,
   "colors": 8,
   "containers": 8,
   "floor": 6,
@@ -604,399 +652,807 @@
   "name": "Level025",
   "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Level gốc của game (difficulty 0): 8 container, sàn 9 ô, không chỗ trống, 5 House. Bot xếp vào mức Dễ.",
+  "challenge": "Giới thiệu Locked Container. Bỏ 5 House để level chỉ có 1 element mới. Container #5 đóng băng (số đếm 2) và giữ 2 Blue, 2 Orange: phải hoàn thành 2 squad màu khác trước thì mới gom được Blue và Orange. Bot: D 4 → 8.",
   "pets": 32,
   "hidden": 0,
-  "houses": 5,
+  "houses": 0,
   "space": 0,
+  "locked": 1,
+  "restricted": 0,
   "colors": 8,
   "containers": 8,
   "floor": 9,
-  "solution": 32,
-  "D": 4,
-  "miss": 0.010000000000000009,
+  "solution": 30,
+  "D": 8,
+  "miss": 0,
   "w": {
+   "newbie": 0.56,
+   "casual": 0.81,
+   "skilled": 1,
+   "expert": 1
+  },
+  "source": "game+elements",
+  "botTier": "Normal",
+  "baseD": 4,
+  "baseW": {
    "newbie": 0.67,
    "casual": 0.96,
    "skilled": 1,
    "expert": 1
   },
-  "source": "game",
-  "botTier": "Easy"
+  "baseTier": "Easy",
+  "steps": [
+   {
+    "kind": "L",
+    "i": 5,
+    "n": 2,
+    "dD": 2,
+    "ok": true
+   }
+  ]
  },
  {
   "n": 26,
   "name": "Level026",
   "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Level gốc của game (difficulty 0): 8 container, sàn 7 ô, không chỗ trống, 2 House. Bot xếp vào mức Thường.",
+  "challenge": "Thêm: container #4 đóng băng, số đếm 2. Bot: D 13 → 21.",
   "pets": 32,
   "hidden": 0,
   "houses": 2,
   "space": 0,
+  "locked": 1,
+  "restricted": 0,
   "colors": 8,
   "containers": 8,
   "floor": 7,
-  "solution": 23,
-  "D": 13,
+  "solution": 25,
+  "D": 21,
   "miss": 0,
   "w": {
+   "newbie": 0.27,
+   "casual": 0.51,
+   "skilled": 0.8666666666666667,
+   "expert": 1
+  },
+  "source": "game+elements",
+  "botTier": "Normal",
+  "baseD": 13,
+  "baseW": {
    "newbie": 0.34,
    "casual": 0.76,
    "skilled": 0.95,
    "expert": 1
   },
-  "source": "game",
-  "botTier": "Normal"
+  "baseTier": "Normal",
+  "steps": [
+   {
+    "kind": "L",
+    "i": 4,
+    "n": 2,
+    "dD": 8,
+    "ok": true
+   }
+  ]
  },
  {
   "n": 27,
   "name": "Level027",
   "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Level gốc của game (difficulty 0): 8 container, sàn 8 ô, không chỗ trống, 6 House. Bot xếp vào mức Thường.",
+  "challenge": "Thêm: container #4 đóng băng, số đếm 2 (trước là House). Bot: D 7 → 8.",
   "pets": 32,
   "hidden": 0,
-  "houses": 6,
+  "houses": 5,
   "space": 0,
+  "locked": 1,
+  "restricted": 0,
   "colors": 8,
   "containers": 8,
   "floor": 8,
   "solution": 28,
-  "D": 7,
+  "D": 8,
   "miss": 0,
   "w": {
+   "newbie": 0.54,
+   "casual": 0.84,
+   "skilled": 1,
+   "expert": 1
+  },
+  "source": "game+elements",
+  "botTier": "Normal",
+  "baseD": 7,
+  "baseW": {
    "newbie": 0.63,
    "casual": 0.84,
    "skilled": 1,
    "expert": 1
   },
-  "source": "game",
-  "botTier": "Normal"
+  "baseTier": "Normal",
+  "steps": [
+   {
+    "kind": "L",
+    "i": 4,
+    "n": 2,
+    "fromHouse": 4,
+    "dD": 1,
+    "ok": false
+   }
+  ]
  },
  {
   "n": 28,
   "name": "Level028",
   "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Level gốc của game (difficulty 0): 8 container, sàn 6 ô, không chỗ trống, 5 House. Bot xếp vào mức Thường.",
+  "challenge": "Thêm: container #7 đóng băng, số đếm 4 (trước là House); container #4 đóng băng, số đếm 2 (trước là House). Bot: D 18 → 21. Bot không đo được khó hơn ở: container #4 đóng băng, số đếm 2 (trước là House).",
   "pets": 32,
   "hidden": 0,
-  "houses": 5,
+  "houses": 3,
   "space": 0,
+  "locked": 2,
+  "restricted": 0,
   "colors": 8,
   "containers": 8,
   "floor": 6,
   "solution": 22,
-  "D": 18,
+  "D": 21,
   "miss": 0,
   "w": {
+   "newbie": 0.3,
+   "casual": 0.46,
+   "skilled": 0.9,
+   "expert": 1
+  },
+  "source": "game+elements",
+  "botTier": "Normal",
+  "baseD": 18,
+  "baseW": {
    "newbie": 0.26,
    "casual": 0.55,
    "skilled": 0.95,
    "expert": 1
   },
-  "source": "game",
-  "botTier": "Normal"
+  "baseTier": "Normal",
+  "steps": [
+   {
+    "kind": "L",
+    "i": 7,
+    "n": 4,
+    "fromHouse": 0,
+    "dD": 3,
+    "ok": true
+   },
+   {
+    "kind": "L",
+    "i": 4,
+    "n": 2,
+    "fromHouse": 0,
+    "dD": 0,
+    "ok": false
+   }
+  ]
  },
  {
   "n": 29,
   "name": "Level029",
   "tier": "Super Hard",
   "difficulty": 2,
-  "challenge": "Level gốc của game (difficulty 2): 9 container, sàn 7 ô, không chỗ trống, 27 buddy ẩn, 3 House. Bot xếp vào mức Khó.",
+  "challenge": "Thêm: container #6 đóng băng, số đếm 4. Bot: D 53 → 66.",
   "pets": 36,
   "hidden": 27,
   "houses": 3,
   "space": 0,
+  "locked": 1,
+  "restricted": 0,
   "colors": 9,
   "containers": 9,
   "floor": 7,
-  "solution": 39,
-  "D": 53,
-  "miss": 0.19999999999999996,
+  "solution": 42,
+  "D": 66,
+  "miss": 0,
   "w": {
+   "newbie": 0.02,
+   "casual": 0.11,
+   "skilled": 0.35,
+   "expert": 0.5333333333333333
+  },
+  "source": "game+elements",
+  "botTier": "Super Hard",
+  "baseD": 53,
+  "baseW": {
    "newbie": 0.02,
    "casual": 0.05,
    "skilled": 0.2,
    "expert": 1
   },
-  "source": "game",
-  "botTier": "Hard"
+  "baseTier": "Hard",
+  "steps": [
+   {
+    "kind": "L",
+    "i": 6,
+    "n": 4,
+    "dD": 13,
+    "ok": true
+   }
+  ]
  },
  {
   "n": 30,
   "name": "Level030",
   "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Level gốc của game (difficulty 0): 9 container, sàn 7 ô, 4 chỗ trống, 14 buddy ẩn. Bot xếp vào mức Dễ.",
+  "challenge": "Giới thiệu Restricted Container. Dồn 3 buddy của container #5 vào chỗ trống của các container khác, để #5 là container trống duy nhất và mang biển cấm Pink: Pink không vào được, các màu khác vào được. Bot: D 4 → 4.",
   "pets": 32,
-  "hidden": 14,
+  "hidden": 16,
   "houses": 0,
   "space": 4,
+  "locked": 0,
+  "restricted": 1,
   "colors": 8,
   "containers": 9,
   "floor": 7,
   "solution": 23,
   "D": 4,
-  "miss": 0.020000000000000018,
+  "miss": 0.030000000000000027,
   "w": {
+   "newbie": 0.72,
+   "casual": 0.96,
+   "skilled": 1,
+   "expert": 1
+  },
+  "source": "game+elements",
+  "botTier": "Easy",
+  "baseD": 4,
+  "baseW": {
    "newbie": 0.71,
    "casual": 0.96,
    "skilled": 1,
    "expert": 1
   },
-  "source": "game",
-  "botTier": "Easy"
+  "baseTier": "Easy",
+  "steps": [
+   {
+    "kind": "R",
+    "i": 5,
+    "c": 4,
+    "dD": 1,
+    "ok": true,
+    "uses": 0
+   }
+  ]
  },
  {
   "n": 31,
   "name": "Level031",
   "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Level gốc của game (difficulty 0): 8 container, sàn 9 ô, không chỗ trống, 17 buddy ẩn, 3 House. Bot xếp vào mức Dễ.",
+  "challenge": "Thêm: container #5 chặn Pink; container #2 đóng băng, số đếm 2 (trước là House). Bot: D 7 → 7. Bot không đo được khó hơn ở: container #5 chặn Pink; container #2 đóng băng, số đếm 2 (trước là House).",
   "pets": 32,
   "hidden": 17,
-  "houses": 3,
+  "houses": 2,
   "space": 0,
+  "locked": 1,
+  "restricted": 1,
   "colors": 8,
   "containers": 8,
   "floor": 9,
-  "solution": 33,
+  "solution": 31,
   "D": 7,
   "miss": 0,
   "w": {
+   "newbie": 0.66,
+   "casual": 0.82,
+   "skilled": 1,
+   "expert": 1
+  },
+  "source": "game+elements",
+  "botTier": "Normal",
+  "baseD": 7,
+  "baseW": {
    "newbie": 0.65,
    "casual": 0.85,
    "skilled": 1,
    "expert": 1
   },
-  "source": "game",
-  "botTier": "Easy"
+  "baseTier": "Easy",
+  "steps": [
+   {
+    "kind": "R",
+    "i": 5,
+    "c": 4,
+    "dD": 0,
+    "ok": false,
+    "uses": 1
+   },
+   {
+    "kind": "L",
+    "i": 2,
+    "n": 2,
+    "fromHouse": 6,
+    "dD": 0,
+    "ok": false
+   }
+  ]
  },
  {
   "n": 32,
   "name": "Level032",
   "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Level gốc của game (difficulty 0): 8 container, sàn 10 ô, không chỗ trống, 18 buddy ẩn, 3 House. Bot xếp vào mức Dễ.",
+  "challenge": "Thêm: container #0 chặn Blue; container #1 đóng băng, số đếm 4. Bot: D 1 → 19.",
   "pets": 32,
   "hidden": 18,
   "houses": 3,
   "space": 0,
+  "locked": 1,
+  "restricted": 1,
   "colors": 8,
   "containers": 8,
   "floor": 10,
-  "solution": 29,
-  "D": 1,
-  "miss": 0.2400000000000001,
+  "solution": 30,
+  "D": 19,
+  "miss": 0.53,
   "w": {
+   "newbie": 0.88,
+   "casual": 0.95,
+   "skilled": 0.45,
+   "expert": 1
+  },
+  "source": "game+elements",
+  "botTier": "Easy",
+  "baseD": 1,
+  "baseW": {
    "newbie": 0.89,
    "casual": 1,
    "skilled": 1,
    "expert": 1
   },
-  "source": "game",
-  "botTier": "Easy"
+  "baseTier": "Easy",
+  "steps": [
+   {
+    "kind": "R",
+    "i": 0,
+    "c": 1,
+    "dD": 9,
+    "ok": false,
+    "uses": 2
+   },
+   {
+    "kind": "L",
+    "i": 1,
+    "n": 4,
+    "dD": 9,
+    "ok": false
+   }
+  ]
  },
  {
   "n": 33,
   "name": "Level033",
   "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Level gốc của game (difficulty 0): 9 container, sàn 8 ô, không chỗ trống, 18 buddy ẩn. Bot xếp vào mức Thường.",
+  "challenge": "Thêm: container #0 chặn Pink; container #5 chặn Pink. Bot: D 11 → 28.",
   "pets": 36,
   "hidden": 18,
   "houses": 0,
   "space": 0,
+  "locked": 0,
+  "restricted": 2,
   "colors": 9,
   "containers": 9,
   "floor": 8,
-  "solution": 31,
-  "D": 11,
-  "miss": 0,
+  "solution": 33,
+  "D": 28,
+  "miss": 0.2666666666666667,
   "w": {
+   "newbie": 0.2,
+   "casual": 0.7,
+   "skilled": 0.5333333333333333,
+   "expert": 1
+  },
+  "source": "game+elements",
+  "botTier": "Normal",
+  "baseD": 11,
+  "baseW": {
    "newbie": 0.24,
    "casual": 0.84,
    "skilled": 1,
    "expert": 1
   },
-  "source": "game",
-  "botTier": "Normal"
+  "baseTier": "Normal",
+  "steps": [
+   {
+    "kind": "R",
+    "i": 0,
+    "c": 4,
+    "dD": 7,
+    "ok": false,
+    "uses": 1
+   },
+   {
+    "kind": "R",
+    "i": 5,
+    "c": 4,
+    "dD": 10,
+    "ok": false,
+    "uses": 0
+   }
+  ]
  },
  {
   "n": 34,
   "name": "Level034",
   "tier": "Hard",
   "difficulty": 1,
-  "challenge": "Level gốc của game (difficulty 1): 9 container, sàn 6 ô, không chỗ trống, 23 buddy ẩn, 4 House. Bot xếp vào mức Rất khó.",
+  "challenge": "Thêm: container #2 đóng băng, số đếm 2 (trước là House). Bot: D 76 → 78.",
   "pets": 36,
   "hidden": 23,
-  "houses": 4,
+  "houses": 3,
   "space": 0,
+  "locked": 1,
+  "restricted": 0,
   "colors": 9,
   "containers": 9,
   "floor": 6,
-  "solution": 32,
-  "D": 76,
-  "miss": 0.5,
+  "solution": 33,
+  "D": 78,
+  "miss": 0.5666666666666667,
   "w": {
+   "newbie": 0.01,
+   "casual": 0.09,
+   "skilled": 0.36666666666666664,
+   "expert": 0.23333333333333334
+  },
+  "source": "game+elements",
+  "botTier": "Super Hard",
+  "baseD": 76,
+  "baseW": {
    "newbie": 0.04,
    "casual": 0.05,
    "skilled": 0.35,
    "expert": 0.3
   },
-  "source": "game",
-  "botTier": "Super Hard"
+  "baseTier": "Super Hard",
+  "steps": [
+   {
+    "kind": "L",
+    "i": 2,
+    "n": 2,
+    "fromHouse": 6,
+    "dD": 2,
+    "ok": true
+   }
+  ]
  },
  {
   "n": 35,
   "name": "Level035",
   "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Level gốc của game (difficulty 0): 9 container, sàn 10 ô, không chỗ trống, 18 buddy ẩn. Bot xếp vào mức Dễ.",
+  "challenge": "Thêm: container #2 chặn Pink; container #4 đóng băng, số đếm 4. Bot: D 3 → 18.",
   "pets": 36,
   "hidden": 18,
   "houses": 0,
   "space": 0,
+  "locked": 1,
+  "restricted": 1,
   "colors": 9,
   "containers": 9,
   "floor": 10,
-  "solution": 33,
-  "D": 3,
-  "miss": 0.10000000000000009,
+  "solution": 35,
+  "D": 18,
+  "miss": 0.2466666666666667,
   "w": {
+   "newbie": 0.73,
+   "casual": 0.86,
+   "skilled": 0.5833333333333334,
+   "expert": 1
+  },
+  "source": "game+elements",
+  "botTier": "Normal",
+  "baseD": 3,
+  "baseW": {
    "newbie": 0.75,
    "casual": 1,
    "skilled": 1,
    "expert": 1
   },
-  "source": "game",
-  "botTier": "Easy"
+  "baseTier": "Easy",
+  "steps": [
+   {
+    "kind": "R",
+    "i": 2,
+    "c": 4,
+    "dD": 6,
+    "ok": true,
+    "uses": 1
+   },
+   {
+    "kind": "L",
+    "i": 4,
+    "n": 4,
+    "dD": 9,
+    "ok": false
+   }
+  ]
  },
  {
   "n": 36,
   "name": "Level036",
   "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Level gốc của game (difficulty 0): 9 container, sàn 8 ô, không chỗ trống, 18 buddy ẩn, 3 House. Bot xếp vào mức Thường.",
+  "challenge": "Thêm: container #8 đóng băng, số đếm 3 (trước là House); container #6 chặn Purple. Bot: D 17 → 28.",
   "pets": 36,
   "hidden": 18,
-  "houses": 3,
+  "houses": 2,
   "space": 0,
+  "locked": 1,
+  "restricted": 1,
   "colors": 9,
   "containers": 9,
   "floor": 8,
-  "solution": 31,
-  "D": 17,
+  "solution": 35,
+  "D": 28,
   "miss": 0,
   "w": {
+   "newbie": 0.15,
+   "casual": 0.3,
+   "skilled": 0.8166666666666667,
+   "expert": 1
+  },
+  "source": "game+elements",
+  "botTier": "Normal",
+  "baseD": 17,
+  "baseW": {
    "newbie": 0.35,
    "casual": 0.5,
    "skilled": 0.9833333333333333,
    "expert": 1
   },
-  "source": "game",
-  "botTier": "Normal"
+  "baseTier": "Normal",
+  "steps": [
+   {
+    "kind": "L",
+    "i": 8,
+    "n": 3,
+    "fromHouse": 3,
+    "dD": 6,
+    "ok": true
+   },
+   {
+    "kind": "R",
+    "i": 6,
+    "c": 6,
+    "dD": 5,
+    "ok": true,
+    "uses": 2
+   }
+  ]
  },
  {
   "n": 37,
   "name": "Level037",
   "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Level gốc của game (difficulty 0): 9 container, sàn 7 ô, 4 chỗ trống, 14 buddy ẩn, 4 House. Bot xếp vào mức Khó.",
+  "challenge": "Thêm: container #0 chặn Green; container #1 đóng băng, số đếm 3 (trước là House). Bot: D 45 → 52.",
   "pets": 32,
   "hidden": 14,
-  "houses": 4,
+  "houses": 3,
   "space": 4,
+  "locked": 1,
+  "restricted": 1,
   "colors": 8,
   "containers": 9,
   "floor": 7,
-  "solution": 35,
-  "D": 45,
-  "miss": 0.55,
+  "solution": 36,
+  "D": 52,
+  "miss": 0.8066666666666666,
   "w": {
+   "newbie": 0.06,
+   "casual": 0.11,
+   "skilled": 0.18333333333333332,
+   "expert": 1
+  },
+  "source": "game+elements",
+  "botTier": "Hard",
+  "baseD": 45,
+  "baseW": {
    "newbie": 0.13,
    "casual": 0.33,
    "skilled": 0.25,
    "expert": 1
   },
-  "source": "game",
-  "botTier": "Hard"
+  "baseTier": "Hard",
+  "steps": [
+   {
+    "kind": "R",
+    "i": 0,
+    "c": 2,
+    "dD": 2,
+    "ok": true,
+    "uses": 2
+   },
+   {
+    "kind": "L",
+    "i": 1,
+    "n": 3,
+    "fromHouse": 2,
+    "dD": 5,
+    "ok": false
+   }
+  ]
  },
  {
   "n": 38,
   "name": "Level038",
   "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Level gốc của game (difficulty 0): 10 container, sàn 9 ô, không chỗ trống, 20 buddy ẩn, 4 House. Bot xếp vào mức Thường.",
+  "challenge": "Thêm: container #4 đóng băng, số đếm 3; container #7 đóng băng, số đếm 3 (trước là House); container #2 chặn Cyan. Bot: D 28 → 32. Bot không đo được khó hơn ở: container #7 đóng băng, số đếm 3 (trước là House).",
   "pets": 40,
   "hidden": 20,
-  "houses": 4,
+  "houses": 3,
   "space": 0,
+  "locked": 2,
+  "restricted": 1,
   "colors": 10,
   "containers": 10,
   "floor": 9,
-  "solution": 37,
-  "D": 28,
-  "miss": 0.09999999999999998,
+  "solution": 42,
+  "D": 32,
+  "miss": 0.21,
   "w": {
+   "newbie": 0.07,
+   "casual": 0.09,
+   "skilled": 0.85,
+   "expert": 1
+  },
+  "source": "game+elements",
+  "botTier": "Hard",
+  "baseD": 28,
+  "baseW": {
    "newbie": 0.05,
    "casual": 0.2,
    "skilled": 0.9166666666666666,
    "expert": 1
   },
-  "source": "game",
-  "botTier": "Normal"
+  "baseTier": "Normal",
+  "steps": [
+   {
+    "kind": "L",
+    "i": 4,
+    "n": 3,
+    "dD": 2,
+    "ok": true
+   },
+   {
+    "kind": "L",
+    "i": 7,
+    "n": 3,
+    "fromHouse": 5,
+    "dD": 0,
+    "ok": false
+   },
+   {
+    "kind": "R",
+    "i": 2,
+    "c": 7,
+    "dD": 2,
+    "ok": true,
+    "uses": 2
+   }
+  ]
  },
  {
   "n": 39,
   "name": "Level039",
   "tier": "Super Hard",
   "difficulty": 2,
-  "challenge": "Level gốc của game (difficulty 2): 9 container, sàn 6 ô, không chỗ trống, 18 buddy ẩn, 6 House. Bot xếp vào mức Khó.",
+  "challenge": "Thêm: container #2 đóng băng, số đếm 2 (trước là House); container #1 chặn Cyan. Bot: D 49 → 63. Bot không đo được khó hơn ở: container #1 chặn Cyan.",
   "pets": 36,
   "hidden": 18,
-  "houses": 6,
+  "houses": 5,
   "space": 0,
+  "locked": 1,
+  "restricted": 1,
   "colors": 9,
   "containers": 9,
   "floor": 6,
-  "solution": 36,
-  "D": 49,
-  "miss": 0.2,
+  "solution": 37,
+  "D": 63,
+  "miss": 0,
   "w": {
+   "newbie": 0,
+   "casual": 0.04,
+   "skilled": 0.13333333333333333,
+   "expert": 0.8
+  },
+  "source": "game+elements",
+  "botTier": "Super Hard",
+  "baseD": 49,
+  "baseW": {
    "newbie": 0,
    "casual": 0.06,
    "skilled": 0.38333333333333336,
    "expert": 0.9666666666666667
   },
-  "source": "game",
-  "botTier": "Hard"
+  "baseTier": "Hard",
+  "steps": [
+   {
+    "kind": "L",
+    "i": 2,
+    "n": 2,
+    "fromHouse": 1,
+    "dD": 14,
+    "ok": true
+   },
+   {
+    "kind": "R",
+    "i": 1,
+    "c": 7,
+    "dD": 0,
+    "ok": false,
+    "uses": 1
+   }
+  ]
  },
  {
   "n": 40,
   "name": "Level040",
   "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Level gốc của game (difficulty 0): 8 container, sàn 7 ô, không chỗ trống, 12 buddy ẩn, 3 House. Bot xếp vào mức Thường.",
+  "challenge": "Thêm: container #3 đóng băng, số đếm 4; container #0 chặn Red; container #1 đóng băng, số đếm 2. Bot: D 12 → 26. Bot không đo được khó hơn ở: container #0 chặn Red.",
   "pets": 32,
   "hidden": 12,
   "houses": 3,
   "space": 0,
+  "locked": 2,
+  "restricted": 1,
   "colors": 8,
   "containers": 8,
   "floor": 7,
-  "solution": 26,
-  "D": 12,
+  "solution": 29,
+  "D": 26,
   "miss": 0,
   "w": {
+   "newbie": 0.23,
+   "casual": 0.35,
+   "skilled": 0.8333333333333334,
+   "expert": 1
+  },
+  "source": "game+elements",
+  "botTier": "Normal",
+  "baseD": 12,
+  "baseW": {
    "newbie": 0.35,
    "casual": 0.78,
    "skilled": 0.95,
    "expert": 1
   },
-  "source": "game",
-  "botTier": "Normal"
+  "baseTier": "Normal",
+  "steps": [
+   {
+    "kind": "L",
+    "i": 3,
+    "n": 4,
+    "dD": 11,
+    "ok": true
+   },
+   {
+    "kind": "R",
+    "i": 0,
+    "c": 0,
+    "dD": 0,
+    "ok": false,
+    "uses": 2
+   },
+   {
+    "kind": "L",
+    "i": 1,
+    "n": 2,
+    "dD": 3,
+    "ok": true
+   }
+  ]
  }
 ]

@@ -20,7 +20,7 @@ export function score(G, st) {
   const free = freeTiles(st), used = G.n - free;
   for (const k of st.c) {
     if (k.gone) { v += 60; continue; }
-    if (k.cur >= 0) { v -= 6; continue; }
+    if (k.cur >= 0 || k.lock) { v -= 6; continue; }
     const n = k.s.length;
     if (!n) { v += 7; continue; }
     let ch = 0, unk = 0;
@@ -57,7 +57,7 @@ export function botMove(id, ctx, st) {
     return pick(pool, r).m;
   }
   if (id === 'skilled') {
-    const sc = sims.map(s => score(G, s.st) + (ctx.seen.has(s.key) ? -40 : 0) + (s.ev.some(e => e.e === 'reveal' || e.e === 'open') ? 4 : 0));
+    const sc = sims.map(s => score(G, s.st) + (ctx.seen.has(s.key) ? -40 : 0) + (s.ev.some(e => e.e === 'reveal' || e.e === 'open' || e.e === 'thaw') ? 4 : 0));
     return softmax(sims, sc, 3, r).m;
   }
   // expert: look ahead
@@ -65,7 +65,7 @@ export function botMove(id, ctx, st) {
   return softmax(sims, sc, 0.7, r).m;
 }
 const moved = s => (s.ev.find(e => e.e === 'move') || {n: 0}).n;
-const info = ev => ev.some(e => e.e === 'reveal' || e.e === 'open') ? 5 : 0;
+const info = ev => ev.some(e => e.e === 'reveal' || e.e === 'open' || e.e === 'thaw') ? 5 : 0;
 function softmax(items, sc, T, r) {
   const mx = Math.max(...sc), w = sc.map(v => Math.exp((v - mx) / T)), tot = w.reduce((a, b) => a + b, 0);
   let x = r() * tot; for (let i = 0; i < items.length; i++) { x -= w[i]; if (x <= 0) return items[i]; }

@@ -1,7 +1,7 @@
 import './style.css';
 import BUILTIN from './data/levels.json';
 import SAMPLES from './data/samples.json';
-import {CAP, PALETTE, DIFF_NAME, colorHex, colorName, normalize, serialize, parseAny, check, stats, curtainOf, setCurtain, makeContainer, makeLevel, doorOf, zip} from './format.js';
+import {CAP, PALETTE, DIFF_NAME, colorHex, colorName, normalize, serialize, parseAny, check, stats, curtainOf, setCurtain, lockOf, setLock, banOf, setBan, makeContainer, makeLevel, doorOf, zip} from './format.js';
 import {RULES, geometry, newGame, moves, apply, won, isOpen, top, run, accepts, removeBooster, keyOf, view} from './engine.js';
 import {BOTS, TRIES, botMove, rng, solve, diffScore} from './bots.js';
 import {draw} from './render.js';
@@ -61,6 +61,8 @@ function metaLine(e) {
   parts.push(`${s.containers} cont`, `floor ${s.floor}`);
   if (s.hidden) parts.push(`${s.hidden} ?`);
   if (s.houses) parts.push(`${s.houses} house`);
+  if (s.locked) parts.push(`${s.locked} locked`);
+  if (s.restricted) parts.push(`${s.restricted} restricted`);
   return parts.join(' · ');
 }
 function renderList() {
@@ -191,6 +193,7 @@ function afterMove(ev = []) {
   const cl = ev.filter(e => e.e === 'clear'), op = ev.filter(e => e.e === 'open');
   if (won(P.st)) { P.over = 'won'; banner(`Level complete in ${P.moves} moves!`, 'won'); stopAuto(); }
   else if (!moves(P.st).length) { P.over = 'lost'; banner('Stuck: no legal move left. Undo or Restart.', 'lost'); stopAuto(); }
+  else if (ev.some(e => e.e === 'thaw')) banner('The ice broke!', 'info', 1400);
   else if (op.length) banner(`House${op.length > 1 ? 's' : ''} opened (${colorName(op[0].col)})`, 'info', 1400);
   else if (cl.length) banner(`${colorName(cl[0].col)} squad!`, 'info', 900);
   else $('#banner').hidden = true;
@@ -316,7 +319,7 @@ function paneLevel() {
   <div class="fields"><label class="fld full"><span>Target tier</span><select data-m="tier"><option value="">–</option>${TIERS.map(t => `<option ${m.tier === t ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
   <label class="fld full"><span>Challenge</span><textarea data-m="challenge" rows="3">${esc(m.challenge || '')}</textarea></label></div>
   <h3>Contents</h3>
-  <table class="tally"><tr><td>Containers</td><td>${s.containers}</td></tr><tr><td>Center Floor tiles</td><td>${s.floor}</td></tr><tr><td>Colors</td><td>${s.colors}</td></tr><tr><td>Buddies</td><td>${s.pets}</td></tr><tr><td>Empty spaces in containers</td><td>${s.space}</td></tr><tr><td>Hidden buddies</td><td>${s.hidden}</td></tr><tr><td>Houses</td><td>${s.houses}</td></tr></table>
+  <table class="tally"><tr><td>Containers</td><td>${s.containers}</td></tr><tr><td>Center Floor tiles</td><td>${s.floor}</td></tr><tr><td>Colors</td><td>${s.colors}</td></tr><tr><td>Buddies</td><td>${s.pets}</td></tr><tr><td>Empty spaces in containers</td><td>${s.space}</td></tr><tr><td>Hidden buddies</td><td>${s.hidden}</td></tr><tr><td>Houses</td><td>${s.houses}</td></tr><tr><td>Locked Containers</td><td>${s.locked}</td></tr><tr><td>Restricted Containers</td><td>${s.restricted}</td></tr></table>
   <h3>Buddies per color</h3>
   <table class="tally">${[...counts].sort((a, b) => a[0] - b[0]).map(([c, n]) => `<tr><td><span class="sw" style="display:inline-block;width:14px;height:14px;vertical-align:-2px;background:${colorHex(c)}"></span> ${c} ${esc(colorName(c))}</td><td class="${n % CAP ? 'x' : ''}">${n}</td></tr>`).join('')}</table>
   ${m.report ? `<h3>Last design playtest</h3>${botTable(m.report.w, m.tier, m.report)}` : ''}`;
@@ -342,6 +345,11 @@ function paneCont() {
   <h3>House <code>CurtainFeatureData</code></h3>
   <label class="chk"><input type="checkbox" id="isHouse" ${h >= 0 ? 'checked' : ''}> This container is a House</label>
   ${h >= 0 ? `<label class="fld" style="margin-top:8px"><span>Opens when this squad clears <code>UnlockColorIndex</code></span><select data-house>${PALETTE.map((p, c) => `<option value="${c}" ${h === c ? 'selected' : ''}>${c} ${p.name}</option>`).join('')}</select></label>` : ''}
+  <h3>Locked Container <code>LockedFeatureData</code></h3>
+  <label class="fld"><span>Ice counter (0 = not locked): squads to clear before it opens</span><input id="lockN" type="number" min="0" max="20" step="1" value="${lockOf(k)}"></label>
+  <h3>Restricted Container <code>RestrictedFeatureData</code></h3>
+  <label class="fld"><span>Blocked color (this color can never enter)</span><select id="banC"><option value="-1">– none</option>${PALETTE.map((p, c) => `<option value="${c}" ${banOf(k) === c ? 'selected' : ''}>${c} ${p.name}</option>`).join('')}</select></label>
+  <p class="hint">No game file has these two elements yet; the JSON names are a guess and can be changed in <code>src/format.js</code>.</p>
   <h3>Other fields</h3>
   <div class="fields">
     <label class="fld"><span><code>cell</code></span><input data-c="cell" type="number" value="${k.cell}"></label>
@@ -390,7 +398,7 @@ function paneHelp() {
   <tr><td><code>containers[].side</code></td><td>0 top container (opens down onto tile x, y+1), 1 bottom container (opens up onto x, y−1).</td></tr>
   <tr><td><code>pets</code></td><td>Buddy colors from the back of the tube to the front (last = at the opening). Max 4.</td></tr>
   <tr><td><code>hidden</code></td><td>1 = “?” buddy, one flag per pet.</td></tr>
-  <tr><td><code>features</code></td><td><code>CurtainFeatureData</code> = House; <code>UnlockColorIndex</code> = the squad color that opens it.</td></tr>
+  <tr><td><code>features</code></td><td><code>CurtainFeatureData</code> = House; <code>UnlockColorIndex</code> = the squad color that opens it. <code>LockedFeatureData</code> + <code>Count</code> = Locked Container; <code>RestrictedFeatureData</code> + <code>BlockColorIndex</code> = Restricted Container (names to confirm).</td></tr>
   <tr><td><code>difficulty</code></td><td>0 Normal, 1 Hard, 2 Super Hard (Level034 = 1, Level039 = 2).</td></tr>
   <tr><td><code>holes</code>, <code>cell</code>, <code>offset</code>, <code>key…</code></td><td>Kept as they are; empty in all sample levels.</td></tr></table>
   <h3>Keys</h3><div class="keys"><kbd>V F T B H E</kbd><span>Tools</span><kbd>Ctrl Z / Ctrl Y</kbd><span>Undo / redo (design), Undo move (play)</span><kbd>P</kbd><span>Design ↔ Play test</span><kbd>N</kbd><span>Bot move</span><kbd>R</kbd><span>Restart</span><kbd>I</kbd><span>Ids</span><kbd>Delete</kbd><span>Delete the selected container</span><kbd>[ ]</kbd><span>Previous / next level</span></div>`;
@@ -413,6 +421,8 @@ function wire(pane) {
   on('addBack', () => edit(lv => { const k = lv.containers[selK]; k.pets.unshift(brush); k.hidden.unshift(0); }, true));
   on('delCont', () => edit(lv => { lv.containers.splice(selK, 1); selK = -1; }));
   const ih = pane.querySelector('#isHouse'); if (ih) ih.onchange = () => edit(lv => { const k = lv.containers[selK]; setCurtain(k, ih.checked ? freeHouseColor(lv, k) : -1); }, true);
+  const ln = pane.querySelector('#lockN'); if (ln) ln.onchange = () => edit(lv => setLock(lv.containers[selK], Math.max(0, +ln.value | 0)), true);
+  const bc = pane.querySelector('#banC'); if (bc) bc.onchange = () => edit(lv => setBan(lv.containers[selK], +bc.value), true);
   const hs = pane.querySelector('[data-house]'); if (hs) hs.onchange = () => edit(lv => setCurtain(lv.containers[selK], +hs.value), true);
   on('runSolve', () => {
     const out = pane.querySelector('#solveOut'); out.textContent = 'Solving…';

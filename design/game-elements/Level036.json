@@ -1,0 +1,279 @@
+{
+ "name": "Level036",
+ "levelId": "c0036",
+ "difficulty": 0,
+ "levelDuration": 0.0,
+ "version": 3,
+ "waitingCells": [
+  [
+   2,
+   -1
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   -2,
+   1
+  ],
+  [
+   -1,
+   1
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   1
+  ]
+ ],
+ "holes": [],
+ "containers": [
+  {
+   "side": 0,
+   "cell": 0,
+   "x": 2,
+   "y": -2,
+   "offset": 0.0,
+   "offsetSide": 0.0,
+   "pets": [
+    7,
+    6,
+    5,
+    0
+   ],
+   "hidden": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "keyColors": [],
+   "keyColorIndex": -1,
+   "keyPetIndex": -1,
+   "features": []
+  },
+  {
+   "side": 0,
+   "cell": 0,
+   "x": -2,
+   "y": 0,
+   "offset": 0.0,
+   "offsetSide": 0.0,
+   "pets": [
+    4,
+    6,
+    7,
+    2
+   ],
+   "hidden": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "keyColors": [],
+   "keyColorIndex": -1,
+   "keyPetIndex": -1,
+   "features": []
+  },
+  {
+   "side": 1,
+   "cell": 0,
+   "x": -2,
+   "y": 2,
+   "offset": 0.0,
+   "offsetSide": 0.0,
+   "pets": [
+    3,
+    3,
+    3,
+    8
+   ],
+   "hidden": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "keyColors": [],
+   "keyColorIndex": -1,
+   "keyPetIndex": -1,
+   "features": []
+  },
+  {
+   "side": 0,
+   "cell": 0,
+   "x": 0,
+   "y": -1,
+   "offset": 0.0,
+   "offsetSide": 0.0,
+   "pets": [
+    0,
+    0,
+    7,
+    2
+   ],
+   "hidden": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "keyColors": [],
+   "keyColorIndex": -1,
+   "keyPetIndex": -1,
+   "features": []
+  },
+  {
+   "side": 1,
+   "cell": 0,
+   "x": 2,
+   "y": 1,
+   "offset": 0.0,
+   "offsetSide": 0.0,
+   "pets": [
+    4,
+    5,
+    5,
+    8
+   ],
+   "hidden": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "keyColors": [],
+   "keyColorIndex": -1,
+   "keyPetIndex": -1,
+   "features": []
+  },
+  {
+   "side": 0,
+   "cell": 0,
+   "x": 1,
+   "y": -1,
+   "offset": 0.0,
+   "offsetSide": 0.0,
+   "pets": [
+    3,
+    0,
+    8,
+    6
+   ],
+   "hidden": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "keyColors": [],
+   "keyColorIndex": -1,
+   "keyPetIndex": -1,
+   "features": []
+  },
+  {
+   "side": 1,
+   "cell": 0,
+   "x": 1,
+   "y": 2,
+   "offset": 0.0,
+   "offsetSide": 0.0,
+   "pets": [
+    1,
+    4,
+    4,
+    1
+   ],
+   "hidden": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "keyColors": [],
+   "keyColorIndex": -1,
+   "keyPetIndex": -1,
+   "features": [
+    {
+     "type": "CurtainFeatureData",
+     "UnlockColorIndex": 0
+    },
+    {
+     "type": "RestrictedFeatureData",
+     "BlockColorIndex": 6
+    }
+   ]
+  },
+  {
+   "side": 1,
+   "cell": 0,
+   "x": -1,
+   "y": 2,
+   "offset": 0.0,
+   "offsetSide": 0.0,
+   "pets": [
+    5,
+    7,
+    8,
+    6
+   ],
+   "hidden": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "keyColors": [],
+   "keyColorIndex": -1,
+   "keyPetIndex": -1,
+   "features": [
+    {
+     "type": "CurtainFeatureData",
+     "UnlockColorIndex": 1
+    }
+   ]
+  },
+  {
+   "side": 0,
+   "cell": 0,
+   "x": -1,
+   "y": 0,
+   "offset": 0.0,
+   "offsetSide": 0.0,
+   "pets": [
+    2,
+    1,
+    1,
+    2
+   ],
+   "hidden": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "keyColors": [],
+   "keyColorIndex": -1,
+   "keyPetIndex": -1,
+   "features": [
+    {
+     "type": "LockedFeatureData",
+     "Count": 3
+    }
+   ]
+  }
+ ]
+}

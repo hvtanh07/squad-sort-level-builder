@@ -1,5 +1,5 @@
 // Draws a level (design) or a game state (play test) as SVG. Grid unit = 1 cell, y grows downward like the level file.
-import {CAP, colorHex, colorName, doorOf} from './format.js';
+import {CAP, colorHex, colorName, doorOf, lockOf, banOf} from './format.js';
 
 export const SLOT = 0.5, TUBE = CAP * SLOT + 0.2, TW = 0.78;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
@@ -72,10 +72,10 @@ export function draw(lv, opts = {}) {
     if (play && opts.sel && opts.sel.k === i) { let g = 0; for (let j = n - 1; j >= 0 && pets[j] === pets[n - 1] && !hid[j]; j--) g++; lift = g; }
     pets.forEach((c, j) => {
       const p = slotPos(k, j), up = lift && j >= n - lift ? (k.side === 0 ? .12 : -.12) : 0;
-      const closed = house >= 0;
+      const closed = house >= 0, asleep = closed || (play ? S.lock > 0 : false);
       if (play) {
         const unknown = closed || (hid[j] && !opts.showHidden);
-        out.push(buddy(p.x, p.y + up, c, {unknown, hidden: !unknown && hid[j], awake: !closed && j === n - 1}));
+        out.push(buddy(p.x, p.y + up, c, {unknown, hidden: !unknown && hid[j], awake: !asleep && j === n - 1}));
       } else out.push(buddy(p.x, p.y, c, {hidden: hid[j], awake: j === n - 1 && !closed, label: opts.showNums ? String(c) : ''}));
     });
     if (house >= 0) {
@@ -83,6 +83,16 @@ export function draw(lv, opts = {}) {
       out.push(`<g class="house${play ? '' : ' see'}"><rect x="${hx}" y="${r.y - .02}" width="${hw}" height="${r.h + .04}" rx=".22" fill="${colorHex(house)}"/>`);
       const ry = k.side === 0 ? r.y + .35 : r.y + r.h - .35;
       out.push(`<rect x="${k.x - .2}" y="${ry - .22}" width=".4" height=".44" rx=".08" class="door"/><text x="${k.x}" y="${ry}" class="hl">${esc(colorName(house).replace('Color ', '#'))}</text></g>`);
+    }
+    const lock = play ? S.lock : lockOf(k), ban = play ? S.ban : banOf(k);
+    if (lock > 0) {
+      const bx = k.x + r.w / 2 - .02, by = k.side === 0 ? r.y + .04 : r.y + r.h - .04;
+      out.push(`<g class="ice${play ? '' : ' see'}"><rect x="${r.x - .04}" y="${r.y - .02}" width="${r.w + .08}" height="${r.h + .04}" rx=".22"/><path d="M${r.x + .12} ${r.y + .5} l.18 .25 l-.1 .3 M${r.x + r.w - .12} ${r.y + r.h - .6} l-.2 .2 l.06 .28" class="crk"/>`);
+      out.push(`<circle cx="${bx}" cy="${by}" r=".2" class="cnt"/><text x="${bx}" y="${by + .005}" class="cntt">${lock}</text></g>`);
+    }
+    if (ban >= 0) {
+      const sy = k.side === 0 ? r.y + r.h + .02 : r.y - .02;
+      out.push(`<g class="ban"><circle cx="${k.x}" cy="${sy}" r=".2" fill="${colorHex(ban)}"/><circle cx="${k.x}" cy="${sy}" r=".2" class="ring"/><line x1="${k.x - .14}" y1="${sy + .14}" x2="${k.x + .14}" y2="${sy - .14}" class="slash"/></g>`);
     }
     if (!play && opts.showIds) out.push(`<text class="kid" x="${k.x}" y="${k.side === 0 ? r.y - .18 : r.y + r.h + .22}">#${i}</text>`);
     out.push('</g>');

@@ -2,3 +2,4 @@
 * text=auto
 tests/fixtures/*.json -text
 design/game/*.json -text
+design/game-elements/*.json -text

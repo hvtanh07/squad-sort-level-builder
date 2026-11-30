@@ -2,9 +2,9 @@
  {
   "n": 1,
   "name": "Level001",
-  "tier": "Easy",
+  "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Tutorial 1 (FTUE): chạm container 3 Purple rồi chạm container còn 1 Purple để gom squad đầu tiên.",
+  "challenge": "Level gốc của game (difficulty 0): 2 container, sàn 8 ô, 4 chỗ trống. Bot xếp vào mức Dễ.",
   "pets": 4,
   "hidden": 0,
   "houses": 0,
@@ -14,450 +14,490 @@
   "floor": 8,
   "solution": 1,
   "D": 0,
-  "miss": 0,
+  "miss": 0.3500000000000001,
   "w": {
    "newbie": 1,
    "casual": 1,
    "skilled": 1,
    "expert": 1
-  }
+  },
+  "source": "game",
+  "botTier": "Easy"
  },
  {
   "n": 2,
   "name": "Level002",
-  "tier": "Easy",
+  "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Tutorial 2 (FTUE): đưa 2 Green ra sàn, chọn lại từ sàn để gom; sau đó gom 2 cặp Blue.",
+  "challenge": "Level gốc của game (difficulty 0): 3 container, sàn 8 ô, 4 chỗ trống. Bot xếp vào mức Dễ.",
   "pets": 8,
   "hidden": 0,
   "houses": 0,
   "space": 4,
   "colors": 2,
   "containers": 3,
-  "floor": 4,
+  "floor": 8,
   "solution": 2,
   "D": 0,
-  "miss": 0,
+  "miss": 0.3500000000000001,
   "w": {
    "newbie": 1,
    "casual": 1,
    "skilled": 1,
    "expert": 1
-  }
+  },
+  "source": "game",
+  "botTier": "Easy"
  },
  {
   "n": 3,
   "name": "Level003",
-  "tier": "Easy",
+  "tier": "Normal",
   "difficulty": 0,
-  "challenge": "3 màu xen kẽ, có 1 chỗ trống trong container và sàn rộng: tự làm lần đầu không có hướng dẫn.",
+  "challenge": "Level gốc của game (difficulty 0): 4 container, sàn 8 ô, 4 chỗ trống. Bot xếp vào mức Dễ.",
   "pets": 12,
   "hidden": 0,
   "houses": 0,
   "space": 4,
   "colors": 3,
   "containers": 4,
-  "floor": 5,
-  "solution": 7,
+  "floor": 8,
+  "solution": 3,
   "D": 0,
-  "miss": 0,
+  "miss": 0.3500000000000001,
   "w": {
    "newbie": 1,
    "casual": 1,
    "skilled": 1,
    "expert": 1
-  }
+  },
+  "source": "game",
+  "botTier": "Easy"
  },
  {
   "n": 4,
   "name": "Level004",
-  "tier": "Easy",
+  "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Lần đầu có container ở dưới sàn (mở lên trên): đi qua lại 2 phía.",
-  "pets": 16,
+  "challenge": "Level gốc của game (difficulty 0): 3 container, sàn 8 ô, không chỗ trống. Bot xếp vào mức Dễ.",
+  "pets": 12,
   "hidden": 0,
   "houses": 0,
-  "space": 4,
-  "colors": 4,
-  "containers": 5,
-  "floor": 6,
-  "solution": 12,
+  "space": 0,
+  "colors": 3,
+  "containers": 3,
+  "floor": 8,
+  "solution": 7,
   "D": 0,
-  "miss": 0,
+  "miss": 0.3500000000000001,
   "w": {
-   "newbie": 0.97,
+   "newbie": 1,
    "casual": 1,
    "skilled": 1,
    "expert": 1
-  }
+  },
+  "source": "game",
+  "botTier": "Easy"
  },
  {
   "n": 5,
   "name": "Level005",
   "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Container đầy, không có chỗ trống: sàn 5 ô là chỗ đệm duy nhất. (Mở Undo.)",
+  "challenge": "Level gốc của game (difficulty 0): 4 container, sàn 10 ô, không chỗ trống. Bot xếp vào mức Dễ.",
   "pets": 16,
   "hidden": 0,
   "houses": 0,
   "space": 0,
   "colors": 4,
   "containers": 4,
-  "floor": 5,
-  "solution": 12,
-  "D": 8,
-  "miss": 0,
+  "floor": 10,
+  "solution": 17,
+  "D": 0,
+  "miss": 0.3500000000000001,
   "w": {
-   "newbie": 0.67,
-   "casual": 0.78,
-   "skilled": 0.9833333333333333,
+   "newbie": 1,
+   "casual": 1,
+   "skilled": 1,
    "expert": 1
-  }
+  },
+  "source": "game",
+  "botTier": "Easy"
  },
  {
   "n": 6,
   "name": "Level006",
   "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Sàn chữ U 7 ô, 5 container đầy (không chỗ trống): phải chọn thứ tự đưa ra sàn.",
+  "challenge": "Level gốc của game (difficulty 0): 5 container, sàn 11 ô, không chỗ trống. Bot xếp vào mức Dễ.",
   "pets": 20,
   "hidden": 0,
   "houses": 0,
   "space": 0,
   "colors": 5,
   "containers": 5,
-  "floor": 7,
-  "solution": 17,
-  "D": 6,
-  "miss": 0,
-  "w": {
-   "newbie": 0.61,
-   "casual": 0.89,
-   "skilled": 1,
-   "expert": 1
-  }
- },
- {
-  "n": 7,
-  "name": "Level007",
-  "tier": "Easy",
-  "difficulty": 0,
-  "challenge": "Level nghỉ: sàn rộng 8 ô, 2 container ngắn tạo chỗ trống.",
-  "pets": 20,
-  "hidden": 0,
-  "houses": 0,
-  "space": 4,
-  "colors": 5,
-  "containers": 6,
-  "floor": 8,
-  "solution": 14,
+  "floor": 11,
+  "solution": 16,
   "D": 0,
-  "miss": 0,
+  "miss": 0.3500000000000001,
   "w": {
    "newbie": 1,
    "casual": 1,
    "skilled": 1,
    "expert": 1
-  }
+  },
+  "source": "game",
+  "botTier": "Easy"
+ },
+ {
+  "n": 7,
+  "name": "Level007",
+  "tier": "Normal",
+  "difficulty": 0,
+  "challenge": "Level gốc của game (difficulty 0): 6 container, sàn 8 ô, không chỗ trống. Bot xếp vào mức Dễ.",
+  "pets": 24,
+  "hidden": 0,
+  "houses": 0,
+  "space": 0,
+  "colors": 6,
+  "containers": 6,
+  "floor": 8,
+  "solution": 16,
+  "D": 2,
+  "miss": 0.15000000000000013,
+  "w": {
+   "newbie": 0.8,
+   "casual": 1,
+   "skilled": 1,
+   "expert": 1
+  },
+  "source": "game",
+  "botTier": "Easy"
  },
  {
   "n": 8,
   "name": "Level008",
   "tier": "Normal",
   "difficulty": 0,
-  "challenge": "6 màu, sàn 6 ô, 4 chỗ trống rải ở 3 container ngắn: tận dụng chỗ trống thay vì đổ ra sàn.",
+  "challenge": "Level gốc của game (difficulty 0): 7 container, sàn 12 ô, 4 chỗ trống, 12 buddy ẩn. Bot xếp vào mức Dễ.",
   "pets": 24,
-  "hidden": 0,
+  "hidden": 12,
   "houses": 0,
   "space": 4,
   "colors": 6,
   "containers": 7,
-  "floor": 6,
-  "solution": 21,
-  "D": 6,
-  "miss": 0,
-  "w": {
-   "newbie": 0.62,
-   "casual": 0.91,
-   "skilled": 1,
-   "expert": 1
-  }
- },
- {
-  "n": 9,
-  "name": "Level009",
-  "tier": "Hard",
-  "difficulty": 1,
-  "challenge": "Level khó đầu tiên: 6 container đầy, sàn chỉ 5 ô. Đổ sai màu ra sàn là kẹt.",
-  "pets": 24,
-  "hidden": 0,
-  "houses": 0,
-  "space": 0,
-  "colors": 6,
-  "containers": 6,
-  "floor": 5,
-  "solution": 21,
-  "D": 34,
-  "miss": 0,
-  "w": {
-   "newbie": 0.1,
-   "casual": 0.24,
-   "skilled": 0.6833333333333333,
-   "expert": 1
-  }
- },
- {
-  "n": 10,
-  "name": "Level010",
-  "tier": "Easy",
-  "difficulty": 0,
-  "challenge": "Giới thiệu Hidden buddy \"?\": 2 container có buddy ẩn phía sau, sàn rộng để thử.",
-  "pets": 20,
-  "hidden": 6,
-  "houses": 0,
-  "space": 4,
-  "colors": 5,
-  "containers": 6,
-  "floor": 8,
-  "solution": 14,
+  "floor": 12,
+  "solution": 24,
   "D": 0,
-  "miss": 0,
+  "miss": 0.3500000000000001,
   "w": {
    "newbie": 1,
    "casual": 1,
    "skilled": 1,
    "expert": 1
-  }
+  },
+  "source": "game",
+  "botTier": "Easy"
+ },
+ {
+  "n": 9,
+  "name": "Level009",
+  "tier": "Normal",
+  "difficulty": 0,
+  "challenge": "Level gốc của game (difficulty 0): 6 container, sàn 7 ô, không chỗ trống, 12 buddy ẩn. Bot xếp vào mức Dễ.",
+  "pets": 24,
+  "hidden": 12,
+  "houses": 0,
+  "space": 0,
+  "colors": 6,
+  "containers": 6,
+  "floor": 7,
+  "solution": 21,
+  "D": 7,
+  "miss": 0,
+  "w": {
+   "newbie": 0.53,
+   "casual": 0.91,
+   "skilled": 1,
+   "expert": 1
+  },
+  "source": "game",
+  "botTier": "Easy"
+ },
+ {
+  "n": 10,
+  "name": "Level010",
+  "tier": "Normal",
+  "difficulty": 0,
+  "challenge": "Level gốc của game (difficulty 0): 7 container, sàn 12 ô, không chỗ trống, 6 buddy ẩn. Bot xếp vào mức Dễ.",
+  "pets": 28,
+  "hidden": 6,
+  "houses": 0,
+  "space": 0,
+  "colors": 7,
+  "containers": 7,
+  "floor": 12,
+  "solution": 24,
+  "D": 0,
+  "miss": 0.32000000000000006,
+  "w": {
+   "newbie": 0.97,
+   "casual": 1,
+   "skilled": 1,
+   "expert": 1
+  },
+  "source": "game",
+  "botTier": "Easy"
  },
  {
   "n": 11,
   "name": "Level011",
-  "tier": "Easy",
+  "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Hidden buddy ở một nửa số container, sàn 8 ô. (Mở Shuffle.)",
-  "pets": 24,
-  "hidden": 11,
+  "challenge": "Level gốc của game (difficulty 0): 7 container, sàn 14 ô, không chỗ trống, 9 buddy ẩn. Bot xếp vào mức Dễ.",
+  "pets": 28,
+  "hidden": 9,
   "houses": 0,
-  "space": 4,
-  "colors": 6,
+  "space": 0,
+  "colors": 7,
   "containers": 7,
-  "floor": 8,
-  "solution": 16,
+  "floor": 14,
+  "solution": 25,
   "D": 0,
-  "miss": 0,
+  "miss": 0.3500000000000001,
   "w": {
-   "newbie": 0.99,
+   "newbie": 1,
    "casual": 1,
    "skilled": 1,
    "expert": 1
-  }
+  },
+  "source": "game",
+  "botTier": "Easy"
  },
  {
   "n": 12,
   "name": "Level012",
   "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Gần như mọi container đều có buddy ẩn: phải mở dần để biết màu, sàn 7 ô.",
-  "pets": 24,
-  "hidden": 15,
+  "challenge": "Level gốc của game (difficulty 0): 8 container, sàn 9 ô, không chỗ trống, 9 buddy ẩn. Bot xếp vào mức Dễ.",
+  "pets": 32,
+  "hidden": 9,
   "houses": 0,
   "space": 0,
-  "colors": 6,
-  "containers": 6,
-  "floor": 7,
-  "solution": 25,
-  "D": 7,
-  "miss": 0,
+  "colors": 8,
+  "containers": 8,
+  "floor": 9,
+  "solution": 27,
+  "D": 4,
+  "miss": 0.010000000000000009,
   "w": {
-   "newbie": 0.58,
-   "casual": 0.84,
+   "newbie": 0.7,
+   "casual": 0.96,
    "skilled": 1,
    "expert": 1
-  }
+  },
+  "source": "game",
+  "botTier": "Easy"
  },
  {
   "n": 13,
   "name": "Level013",
   "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Cyan xuất hiện; Hidden buddy nằm giữa stack (GDD: từ level 13). 7 container đầy, sàn 9 ô.",
-  "pets": 28,
+  "challenge": "Level gốc của game (difficulty 0): 8 container, sàn 13 ô, không chỗ trống, 10 buddy ẩn. Bot xếp vào mức Dễ.",
+  "pets": 32,
   "hidden": 10,
   "houses": 0,
   "space": 0,
-  "colors": 7,
-  "containers": 7,
-  "floor": 9,
-  "solution": 30,
-  "D": 7,
-  "miss": 0,
+  "colors": 8,
+  "containers": 8,
+  "floor": 13,
+  "solution": 26,
+  "D": 0,
+  "miss": 0.32000000000000006,
   "w": {
-   "newbie": 0.61,
-   "casual": 0.89,
-   "skilled": 0.9833333333333333,
+   "newbie": 0.97,
+   "casual": 1,
+   "skilled": 1,
    "expert": 1
-  }
+  },
+  "source": "game",
+  "botTier": "Easy"
  },
  {
   "n": 14,
   "name": "Level014",
   "tier": "Hard",
   "difficulty": 1,
-  "challenge": "7 container đầy, sàn 6 ô, buddy ẩn giữa stack: phải giữ sàn trống để kịp phản ứng khi lộ màu.",
-  "pets": 28,
-  "hidden": 14,
-  "houses": 0,
-  "space": 0,
-  "colors": 7,
-  "containers": 7,
-  "floor": 6,
-  "solution": 28,
-  "D": 37,
-  "miss": 0,
-  "w": {
-   "newbie": 0.12,
-   "casual": 0.28,
-   "skilled": 0.55,
-   "expert": 1
-  }
- },
- {
-  "n": 15,
-  "name": "Level015",
-  "tier": "Normal",
-  "difficulty": 0,
-  "challenge": "Sàn chữ T hẹp ở giữa, 8 container (4 chỗ trống) chia 2 phía.",
-  "pets": 28,
-  "hidden": 10,
-  "houses": 0,
-  "space": 4,
-  "colors": 7,
-  "containers": 8,
-  "floor": 7,
-  "solution": 24,
-  "D": 4,
-  "miss": 0,
-  "w": {
-   "newbie": 0.7,
-   "casual": 0.95,
-   "skilled": 1,
-   "expert": 1
-  }
- },
- {
-  "n": 16,
-  "name": "Level016",
-  "tier": "Easy",
-  "difficulty": 0,
-  "challenge": "Level nghỉ: sàn 10 ô, buddy ẩn ít.",
-  "pets": 24,
-  "hidden": 2,
-  "houses": 0,
-  "space": 0,
-  "colors": 6,
-  "containers": 6,
-  "floor": 10,
-  "solution": 22,
-  "D": 0,
-  "miss": 0,
-  "w": {
-   "newbie": 0.98,
-   "casual": 1,
-   "skilled": 1,
-   "expert": 1
-  }
- },
- {
-  "n": 17,
-  "name": "Level017",
-  "tier": "Normal",
-  "difficulty": 0,
-  "challenge": "8 container đầy, buddy ẩn xen kẽ (1 ẩn 1 hiện), 1 container thụt xuống giữa sàn 8 ô.",
-  "pets": 32,
-  "hidden": 6,
-  "houses": 0,
-  "space": 0,
-  "colors": 8,
-  "containers": 8,
-  "floor": 8,
-  "solution": 28,
-  "D": 8,
-  "miss": 0,
-  "w": {
-   "newbie": 0.4,
-   "casual": 0.89,
-   "skilled": 1,
-   "expert": 1
-  }
- },
- {
-  "n": 18,
-  "name": "Level018",
-  "tier": "Normal",
-  "difficulty": 0,
-  "challenge": "8 container đầy, sàn 7 ô: không có chỗ trống, mỗi lần đổ ra sàn phải có kế hoạch gom lại.",
-  "pets": 32,
-  "hidden": 10,
-  "houses": 0,
-  "space": 0,
-  "colors": 8,
-  "containers": 8,
-  "floor": 7,
-  "solution": 30,
-  "D": 17,
-  "miss": 0,
-  "w": {
-   "newbie": 0.21,
-   "casual": 0.61,
-   "skilled": 0.9666666666666667,
-   "expert": 1
-  }
- },
- {
-  "n": 19,
-  "name": "Level019",
-  "tier": "Super Hard",
-  "difficulty": 2,
-  "challenge": "Rất khó: 8 container đầy, sàn 5 ô, phần lớn buddy ẩn. Sai 1-2 bước là kẹt sàn.",
+  "challenge": "Level gốc của game (difficulty 1): 8 container, sàn 6 ô, không chỗ trống, 18 buddy ẩn. Bot xếp vào mức Thường.",
   "pets": 32,
   "hidden": 18,
   "houses": 0,
   "space": 0,
   "colors": 8,
   "containers": 8,
-  "floor": 5,
-  "solution": 33,
-  "D": 87,
+  "floor": 6,
+  "solution": 31,
+  "D": 19,
+  "miss": 0.42999999999999994,
+  "w": {
+   "newbie": 0.1,
+   "casual": 0.58,
+   "skilled": 1,
+   "expert": 0.9666666666666667
+  },
+  "source": "game",
+  "botTier": "Normal"
+ },
+ {
+  "n": 15,
+  "name": "Level015",
+  "tier": "Normal",
+  "difficulty": 0,
+  "challenge": "Level gốc của game (difficulty 0): 7 container, sàn 8 ô, không chỗ trống, 12 buddy ẩn. Bot xếp vào mức Dễ.",
+  "pets": 28,
+  "hidden": 12,
+  "houses": 0,
+  "space": 0,
+  "colors": 7,
+  "containers": 7,
+  "floor": 8,
+  "solution": 23,
+  "D": 5,
   "miss": 0,
   "w": {
-   "newbie": 0,
-   "casual": 0.02,
-   "skilled": 0.016666666666666666,
-   "expert": 0.3
-  }
+   "newbie": 0.59,
+   "casual": 0.94,
+   "skilled": 1,
+   "expert": 1
+  },
+  "source": "game",
+  "botTier": "Easy"
+ },
+ {
+  "n": 16,
+  "name": "Level016",
+  "tier": "Normal",
+  "difficulty": 0,
+  "challenge": "Level gốc của game (difficulty 0): 8 container, sàn 11 ô, không chỗ trống, 15 buddy ẩn. Bot xếp vào mức Dễ.",
+  "pets": 32,
+  "hidden": 15,
+  "houses": 0,
+  "space": 0,
+  "colors": 8,
+  "containers": 8,
+  "floor": 11,
+  "solution": 30,
+  "D": 3,
+  "miss": 0.1200000000000001,
+  "w": {
+   "newbie": 0.8,
+   "casual": 0.97,
+   "skilled": 1,
+   "expert": 1
+  },
+  "source": "game",
+  "botTier": "Easy"
+ },
+ {
+  "n": 17,
+  "name": "Level017",
+  "tier": "Normal",
+  "difficulty": 0,
+  "challenge": "Level gốc của game (difficulty 0): 8 container, sàn 8 ô, không chỗ trống, 17 buddy ẩn. Bot xếp vào mức Thường.",
+  "pets": 32,
+  "hidden": 17,
+  "houses": 0,
+  "space": 0,
+  "colors": 8,
+  "containers": 8,
+  "floor": 8,
+  "solution": 29,
+  "D": 9,
+  "miss": 0,
+  "w": {
+   "newbie": 0.39,
+   "casual": 0.87,
+   "skilled": 1,
+   "expert": 1
+  },
+  "source": "game",
+  "botTier": "Normal"
+ },
+ {
+  "n": 18,
+  "name": "Level018",
+  "tier": "Normal",
+  "difficulty": 0,
+  "challenge": "Level gốc của game (difficulty 0): 9 container, sàn 10 ô, không chỗ trống, 12 buddy ẩn. Bot xếp vào mức Dễ.",
+  "pets": 36,
+  "hidden": 12,
+  "houses": 0,
+  "space": 0,
+  "colors": 9,
+  "containers": 9,
+  "floor": 10,
+  "solution": 32,
+  "D": 3,
+  "miss": 0.040000000000000036,
+  "w": {
+   "newbie": 0.68,
+   "casual": 0.99,
+   "skilled": 1,
+   "expert": 1
+  },
+  "source": "game",
+  "botTier": "Easy"
+ },
+ {
+  "n": 19,
+  "name": "Level019",
+  "tier": "Super Hard",
+  "difficulty": 2,
+  "challenge": "Level gốc của game (difficulty 2): 9 container, sàn 7 ô, không chỗ trống, 18 buddy ẩn. Bot xếp vào mức Khó.",
+  "pets": 36,
+  "hidden": 18,
+  "houses": 0,
+  "space": 0,
+  "colors": 9,
+  "containers": 9,
+  "floor": 7,
+  "solution": 37,
+  "D": 31,
+  "miss": 0.7433333333333333,
+  "w": {
+   "newbie": 0.02,
+   "casual": 0.26,
+   "skilled": 0.7833333333333333,
+   "expert": 1
+  },
+  "source": "game",
+  "botTier": "Hard"
  },
  {
   "n": 20,
   "name": "Level020",
-  "tier": "Easy",
+  "tier": "Normal",
   "difficulty": 0,
-  "challenge": "Giới thiệu House: 1 House, gom đúng màu để mở. Sàn 8 ô, có chỗ trống.",
-  "pets": 24,
-  "hidden": 2,
-  "houses": 1,
-  "space": 4,
-  "colors": 6,
-  "containers": 7,
-  "floor": 8,
-  "solution": 19,
+  "challenge": "Level gốc của game (difficulty 0): 5 container, sàn 10 ô, không chỗ trống, 3 House. Bot xếp vào mức Dễ.",
+  "pets": 20,
+  "hidden": 0,
+  "houses": 3,
+  "space": 0,
+  "colors": 5,
+  "containers": 5,
+  "floor": 10,
+  "solution": 13,
   "D": 0,
-  "miss": 0,
+  "miss": 0.3500000000000001,
   "w": {
-   "newbie": 0.98,
-   "casual": 0.99,
+   "newbie": 1,
+   "casual": 1,
    "skilled": 1,
    "expert": 1
-  }
+  },
+  "source": "game",
+  "botTier": "Easy"
  },
  {
   "n": 21,
@@ -480,7 +520,8 @@
    "casual": 0.55,
    "skilled": 0.95,
    "expert": 1
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 22,
@@ -503,7 +544,8 @@
    "casual": 0.42,
    "skilled": 0.95,
    "expert": 1
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 23,
@@ -526,7 +568,8 @@
    "casual": 0.99,
    "skilled": 1,
    "expert": 1
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 24,
@@ -549,7 +592,8 @@
    "casual": 0.14,
    "skilled": 0.23333333333333334,
    "expert": 1
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 25,
@@ -572,7 +616,8 @@
    "casual": 0.85,
    "skilled": 1,
    "expert": 1
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 26,
@@ -595,7 +640,8 @@
    "casual": 0.93,
    "skilled": 1,
    "expert": 1
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 27,
@@ -618,7 +664,8 @@
    "casual": 1,
    "skilled": 1,
    "expert": 1
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 28,
@@ -641,7 +688,8 @@
    "casual": 0.79,
    "skilled": 0.9833333333333333,
    "expert": 1
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 29,
@@ -664,7 +712,8 @@
    "casual": 0,
    "skilled": 0,
    "expert": 0.6
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 30,
@@ -687,7 +736,8 @@
    "casual": 0.72,
    "skilled": 1,
    "expert": 1
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 31,
@@ -710,7 +760,8 @@
    "casual": 0.64,
    "skilled": 0.9,
    "expert": 1
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 32,
@@ -733,7 +784,8 @@
    "casual": 1,
    "skilled": 1,
    "expert": 1
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 33,
@@ -756,7 +808,8 @@
    "casual": 0.51,
    "skilled": 0.9666666666666667,
    "expert": 1
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 34,
@@ -779,7 +832,8 @@
    "casual": 0.13,
    "skilled": 0.75,
    "expert": 1
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 35,
@@ -802,7 +856,8 @@
    "casual": 0.89,
    "skilled": 0.9833333333333333,
    "expert": 1
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 36,
@@ -825,7 +880,8 @@
    "casual": 0.39,
    "skilled": 0.9166666666666666,
    "expert": 1
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 37,
@@ -848,7 +904,8 @@
    "casual": 0.09,
    "skilled": 0.26666666666666666,
    "expert": 0.8333333333333334
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 38,
@@ -871,7 +928,8 @@
    "casual": 0.35,
    "skilled": 0.9333333333333333,
    "expert": 1
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 39,
@@ -894,7 +952,8 @@
    "casual": 0.02,
    "skilled": 0.31666666666666665,
    "expert": 0.4666666666666667
-  }
+  },
+  "source": "designed"
  },
  {
   "n": 40,
@@ -917,6 +976,7 @@
    "casual": 0.11,
    "skilled": 0.65,
    "expert": 1
-  }
+  },
+  "source": "designed"
  }
 ]

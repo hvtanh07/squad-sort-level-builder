@@ -1,0 +1,236 @@
+{
+ "name": "Level011",
+ "levelId": "c0011",
+ "difficulty": 0,
+ "levelDuration": 0.0,
+ "version": 3,
+ "waitingCells": [
+  [
+   2,
+   -2
+  ],
+  [
+   -2,
+   -1
+  ],
+  [
+   -1,
+   -1
+  ],
+  [
+   0,
+   -1
+  ],
+  [
+   1,
+   -1
+  ],
+  [
+   2,
+   -1
+  ],
+  [
+   -2,
+   0
+  ],
+  [
+   -1,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   1,
+   2
+  ]
+ ],
+ "holes": [],
+ "containers": [
+  {
+   "side": 0,
+   "cell": 0,
+   "x": -1,
+   "y": -2,
+   "offset": 0.0,
+   "offsetSide": 0.0,
+   "pets": [
+    0,
+    8,
+    1,
+    0
+   ],
+   "hidden": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keyColors": [],
+   "keyColorIndex": -1,
+   "keyPetIndex": -1,
+   "features": []
+  },
+  {
+   "side": 0,
+   "cell": 0,
+   "x": 1,
+   "y": -2,
+   "offset": 0.0,
+   "offsetSide": 0.0,
+   "pets": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "hidden": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keyColors": [],
+   "keyColorIndex": -1,
+   "keyPetIndex": -1,
+   "features": []
+  },
+  {
+   "side": 0,
+   "cell": 0,
+   "x": 0,
+   "y": -2,
+   "offset": 0.0,
+   "offsetSide": 0.0,
+   "pets": [
+    1,
+    2,
+    5,
+    3
+   ],
+   "hidden": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "keyColors": [],
+   "keyColorIndex": -1,
+   "keyPetIndex": -1,
+   "features": []
+  },
+  {
+   "side": 0,
+   "cell": 0,
+   "x": -2,
+   "y": -2,
+   "offset": 0.0,
+   "offsetSide": 0.0,
+   "pets": [
+    8,
+    0,
+    0,
+    2
+   ],
+   "hidden": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "keyColors": [],
+   "keyColorIndex": -1,
+   "keyPetIndex": -1,
+   "features": []
+  },
+  {
+   "side": 1,
+   "cell": 0,
+   "x": -2,
+   "y": 1,
+   "offset": 0.0,
+   "offsetSide": 0.0,
+   "pets": [
+    4,
+    4,
+    5,
+    5
+   ],
+   "hidden": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "keyColors": [],
+   "keyColorIndex": -1,
+   "keyPetIndex": -1,
+   "features": []
+  },
+  {
+   "side": 1,
+   "cell": 0,
+   "x": -1,
+   "y": 1,
+   "offset": 0.0,
+   "offsetSide": 0.0,
+   "pets": [
+    8,
+    1,
+    2,
+    4
+   ],
+   "hidden": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keyColors": [],
+   "keyColorIndex": -1,
+   "keyPetIndex": -1,
+   "features": []
+  },
+  {
+   "side": 1,
+   "cell": 0,
+   "x": 0,
+   "y": 1,
+   "offset": 0.0,
+   "offsetSide": 0.0,
+   "pets": [
+    8,
+    4,
+    1,
+    5
+   ],
+   "hidden": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keyColors": [],
+   "keyColorIndex": -1,
+   "keyPetIndex": -1,
+   "features": []
+  }
+ ]
+}

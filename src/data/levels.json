@@ -908,6 +908,10 @@
       -1
      ],
      [
+      2,
+      -1
+     ],
+     [
       -2,
       0
      ],
@@ -1078,17 +1082,17 @@
    },
    "meta": {
     "tier": "Normal",
-    "challenge": "Level gốc của game (difficulty 0): 6 container, sàn 8 ô, không chỗ trống. Bot xếp vào mức Dễ.",
+    "challenge": "Level gốc của game (difficulty 0): 6 container, sàn 9 ô, không chỗ trống. Bot xếp vào mức Dễ.",
     "source": "game",
     "botTier": "Easy",
     "report": {
      "w": {
-      "newbie": 0.8,
+      "newbie": 0.97,
       "casual": 1,
       "skilled": 1,
       "expert": 1
      },
-     "D": 2,
+     "D": 0,
      "solution": 16,
      "tries": "100 / 100 / 60 / 30 games",
      "seed": 0
